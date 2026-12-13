@@ -1,0 +1,33 @@
+name: Keep Streamlit awake
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch:          # lets you run it by hand
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright==1.48.0 && python -m playwright install --with-deps chromium
+      - name: Open the app and wake it if asleep
+        run: |
+          python - <<'EOF'
+          from playwright.sync_api import sync_playwright
+          URL = "https://uc-ai-discovery-engine.streamlit.app/"
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              pg = b.new_page()
+              pg.goto(URL, wait_until="domcontentloaded", timeout=90000)
+              pg.wait_for_timeout(10000)
+              btn = pg.get_by_role("button", name="Yes, get this app back up!")
+              if btn.count():
+                  btn.first.click()
+                  print("App was asleep: clicked wake-up")
+                  pg.wait_for_timeout(60000)
+              else:
+                  print("App is awake")
+              b.close()
+          EOF
