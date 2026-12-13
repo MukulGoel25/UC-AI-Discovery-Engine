@@ -1,0 +1,523 @@
+{
+  "tag": "v2b",
+  "when": "2026-12-12T18:18",
+  "model": "gemini-3.1-flash-lite",
+  "n": 50,
+  "fields": {
+    "relevant": {
+      "n": 50,
+      "agreement": 0.82,
+      "kappa": 0.565
+    },
+    "repeat_status": {
+      "n": 50,
+      "agreement": 0.74,
+      "kappa": 0.451
+    },
+    "primary_theme": {
+      "n": 50,
+      "agreement": 0.6,
+      "kappa": 0.535
+    },
+    "next_need_handler": {
+      "n": 50,
+      "agreement": 0.9,
+      "kappa": 0.0
+    },
+    "need_trigger": {
+      "n": 50,
+      "agreement": 0.8,
+      "kappa": 0.485
+    },
+    "nothing_went_wrong": {
+      "n": 50,
+      "agreement": 0.76,
+      "kappa": 0.581
+    }
+  },
+  "failures": [
+    {
+      "id": "pla_79b9024c101f16",
+      "field": "relevant",
+      "gold": "true",
+      "model": "false",
+      "text": "Highly professional with great service mentality. I will recommend it to my friend circle"
+    },
+    {
+      "id": "pla_844e8f5654b82b",
+      "field": "relevant",
+      "gold": "true",
+      "model": "false",
+      "text": "great app helped me a few time whenever I needed"
+    },
+    {
+      "id": "pla_b9bd6c34b263f9",
+      "field": "relevant",
+      "gold": "true",
+      "model": "false",
+      "text": "bakwaas bar-bar company ke phone Kar te hai 😡😡😡"
+    },
+    {
+      "id": "you_3f3a9867ea1f22",
+      "field": "relevant",
+      "gold": "false",
+      "model": "true",
+      "text": "As it sits there still clearly leaking. 😆 🤣 😂 😹"
+    },
+    {
+      "id": "you_12c98e6e622335",
+      "field": "relevant",
+      "gold": "false",
+      "model": "true",
+      "text": "After going through the comments, I found many complaints and it seems unreliable. So I’ve decided not to join. I had good expectations as I thought UC was a good company"
+    },
+    {
+      "id": "you_8dc3d7c7e9c9c9",
+      "field": "relevant",
+      "gold": "false",
+      "model": "true",
+      "text": "Vijaywada lanti area lo urban company work avutunda"
+    },
+    {
+      "id": "you_9cf9de28c04f38",
+      "field": "relevant",
+      "gold": "false",
+      "model": "true",
+      "text": "It was still leaking at the compression fitting"
+    },
+    {
+      "id": "you_b7783c8e338c38",
+      "field": "relevant",
+      "gold": "false",
+      "model": "true",
+      "text": "How to check if Urban company's water purifier service is available in my location? Is there any direct link?"
+    },
+    {
+      "id": "you_afde9e7e285074",
+      "field": "relevant",
+      "gold": "false",
+      "model": "true",
+      "text": "Main Mumbai se hu. Mere Ghar main BMC paani hai mujhe sirf UV water purifier chahie . Please sir aap mujhe suggest kare mujhe Urban company ka water purifier Lena chahiye kyunki Urban company main RO by default hai. Please suggest 🙏"
+    },
+    {
+      "id": "pla_2ef7b3851a7490",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "will_not_return",
+      "text": "The expert assigned managed to steal money from my purse. Every time I called customer care, they told me the problem will be resolved within 2 hours. It's now been 3 days. Snabbit has shown zero accountability even after multiple follow-up"
+    },
+    {
+      "id": "pla_0f92b1099bef15",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "will_not_return",
+      "text": "One of the worst professionals even without informing they cancelled the slot due to fake reasons he visited the house and then he went out by telling I got another customer.We are not satisfied yet worst service still no professional assig"
+    },
+    {
+      "id": "pla_f2eb72ae1ed070",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "will_not_return",
+      "text": "people are so unprofessional. random pending charges are added. it's just the same they are running. it was professional before. they are running a lot of hidden pending charges. be careful while you place any order. no support person will "
+    },
+    {
+      "id": "pla_57232550692be0",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "will_not_return",
+      "text": "Very bed experience. The company or incoming professional changes the type of work or item details to charge more"
+    },
+    {
+      "id": "pla_59126cd951c46f",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "will_not_return",
+      "text": "worst app this company depends only on one worker *avoid*"
+    },
+    {
+      "id": "pla_844e8f5654b82b",
+      "field": "repeat_status",
+      "gold": "returned",
+      "model": "unclear",
+      "text": "great app helped me a few time whenever I needed"
+    },
+    {
+      "id": "pla_a2dbd38a2d1718",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "returned",
+      "text": "Amazing service provider for us. Very very thanks got during Diwali, also rate is good. Just request Pl don't send small girls under 25 age, they aren't able to manage. I'm very happy, also got referral discount"
+    },
+    {
+      "id": "you_05ec725bedff33",
+      "field": "repeat_status",
+      "gold": "did_not_return",
+      "model": "will_not_return",
+      "text": "Bhai meri mano to urban company Mt lena ye warranty mante hi nhi hai , 1 saal me mere pani ka tds 5 aa gya but ye solution nikalne ke bajay customer ko convince krte hai ki koi issue hi nhi hai , main to fenk diya ise .. plzz don’t buy urba"
+    },
+    {
+      "id": "you_12c98e6e622335",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "did_not_return",
+      "text": "After going through the comments, I found many complaints and it seems unreliable. So I’ve decided not to join. I had good expectations as I thought UC was a good company"
+    },
+    {
+      "id": "you_635563c8a1f558",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "will_not_return",
+      "text": "urban company don't change the filters in warranty, even if it only running on 10% capacity"
+    },
+    {
+      "id": "you_d19b661449e11b",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "will_not_return",
+      "text": "Saare anadi bharti hai urban clap ki app ke through jo bhi mechanic aata hai"
+    },
+    {
+      "id": "you_fd70b769b765d9",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "did_not_return",
+      "text": "I bought native m2 . worst product.i bought it before 15 days and it's not working since 5 days and their service is not good at all.they even refused for replacement.waste of money"
+    },
+    {
+      "id": "you_dd0d0f184ca500",
+      "field": "repeat_status",
+      "gold": "unclear",
+      "model": "did_not_return",
+      "text": "To contact to urban company customer care there no way to do that I think in service atomberg is best"
+    },
+    {
+      "id": "pla_e80996eb299c00",
+      "field": "primary_theme",
+      "gold": "t18",
+      "model": "t17",
+      "text": "this is where you can get the home services you ever needed, will choose this company over and over again"
+    },
+    {
+      "id": "pla_59126cd951c46f",
+      "field": "primary_theme",
+      "gold": "t11",
+      "model": "t09",
+      "text": "worst app this company depends only on one worker *avoid*"
+    },
+    {
+      "id": "pla_9c4c4f511f08e0",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t15",
+      "text": "\"The app is easy to use and has a clean interface. Finding home services is simple, and the booking process is smooth. Overall, it's a useful app for quick and reliable home service needs.\""
+    },
+    {
+      "id": "pla_7ac05d7ec3677e",
+      "field": "primary_theme",
+      "gold": "t09",
+      "model": "t12",
+      "text": "The technician keeps making videos. He does no work. He just keeps making more videos! Vare vare bad Experience 👎"
+    },
+    {
+      "id": "pla_844e8f5654b82b",
+      "field": "primary_theme",
+      "gold": "t18",
+      "model": "t99",
+      "text": "great app helped me a few time whenever I needed"
+    },
+    {
+      "id": "pla_b9bd6c34b263f9",
+      "field": "primary_theme",
+      "gold": "t15",
+      "model": "t99",
+      "text": "bakwaas bar-bar company ke phone Kar te hai 😡😡😡"
+    },
+    {
+      "id": "pla_8e160d990e2a68",
+      "field": "primary_theme",
+      "gold": "t09",
+      "model": "t14",
+      "text": "Very bad and worst. AC uninstall is very worst and they are lick my copper condenser and also they empty the whole gas . Work is very very bad. Not recommended any one"
+    },
+    {
+      "id": "pla_1b4b69fdbce1ac",
+      "field": "primary_theme",
+      "gold": "t18",
+      "model": "t05",
+      "text": "service was very good. I will definitely prefer Priyadarshini for my next course"
+    },
+    {
+      "id": "pla_34b5f912419e45",
+      "field": "primary_theme",
+      "gold": "t18",
+      "model": "t17",
+      "text": "I have felt and enjoyed a professional oil massage. our body needs it"
+    },
+    {
+      "id": "you_3f3a9867ea1f22",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t14",
+      "text": "As it sits there still clearly leaking. 😆 🤣 😂 😹"
+    },
+    {
+      "id": "you_12c98e6e622335",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t08",
+      "text": "After going through the comments, I found many complaints and it seems unreliable. So I’ve decided not to join. I had good expectations as I thought UC was a good company"
+    },
+    {
+      "id": "you_935da54059a4e1",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t21",
+      "text": "It's not only urban company. Any house maid will leak family secrets"
+    },
+    {
+      "id": "you_8dc3d7c7e9c9c9",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t11",
+      "text": "Vijaywada lanti area lo urban company work avutunda"
+    },
+    {
+      "id": "you_815c5bd0feb610",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t15",
+      "text": "Not showing any section of body massage in Urban company app. Ranchi Jharkhand"
+    },
+    {
+      "id": "you_635563c8a1f558",
+      "field": "primary_theme",
+      "gold": "t23",
+      "model": "t14",
+      "text": "urban company don't change the filters in warranty, even if it only running on 10% capacity"
+    },
+    {
+      "id": "you_9cf9de28c04f38",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t14",
+      "text": "It was still leaking at the compression fitting"
+    },
+    {
+      "id": "you_b7783c8e338c38",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t15",
+      "text": "How to check if Urban company's water purifier service is available in my location? Is there any direct link?"
+    },
+    {
+      "id": "you_5f80d3a1fc5990",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t14",
+      "text": "Maine AO smith isliye nahi liya kyu ki hot water meri requirement nahi thi. And muze nahi pata tha ki running cost long term mein kitni padegi. Again mere area mein TDS is always 500 ke paas ya upar rahta h. Filter ki life bhi high TDS mein"
+    },
+    {
+      "id": "you_dd0d0f184ca500",
+      "field": "primary_theme",
+      "gold": "t14",
+      "model": "t15",
+      "text": "To contact to urban company customer care there no way to do that I think in service atomberg is best"
+    },
+    {
+      "id": "you_afde9e7e285074",
+      "field": "primary_theme",
+      "gold": "t99",
+      "model": "t03",
+      "text": "Main Mumbai se hu. Mere Ghar main BMC paani hai mujhe sirf UV water purifier chahie . Please sir aap mujhe suggest kare mujhe Urban company ka water purifier Lena chahiye kyunki Urban company main RO by default hai. Please suggest 🙏"
+    },
+    {
+      "id": "pla_cea966513c3013",
+      "field": "next_need_handler",
+      "gold": "none_mentioned",
+      "model": "uc",
+      "text": "Dorcas was very good . Enjoyed her services . Will like to book her services again next time !"
+    },
+    {
+      "id": "pla_e80996eb299c00",
+      "field": "next_need_handler",
+      "gold": "none_mentioned",
+      "model": "uc",
+      "text": "this is where you can get the home services you ever needed, will choose this company over and over again"
+    },
+    {
+      "id": "pla_d9e9e7dceec659",
+      "field": "next_need_handler",
+      "gold": "none_mentioned",
+      "model": "uc",
+      "text": "excellent service, very quick and good behaviour also, I want next time also khare"
+    },
+    {
+      "id": "pla_1b4b69fdbce1ac",
+      "field": "next_need_handler",
+      "gold": "none_mentioned",
+      "model": "same_pro_direct",
+      "text": "service was very good. I will definitely prefer Priyadarshini for my next course"
+    },
+    {
+      "id": "you_dd0d0f184ca500",
+      "field": "next_need_handler",
+      "gold": "none_mentioned",
+      "model": "other_app",
+      "text": "To contact to urban company customer care there no way to do that I think in service atomberg is best"
+    },
+    {
+      "id": "pla_cea966513c3013",
+      "field": "need_trigger",
+      "gold": "self_care",
+      "model": "unclear",
+      "text": "Dorcas was very good . Enjoyed her services . Will like to book her services again next time !"
+    },
+    {
+      "id": "pla_8e160d990e2a68",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "reactive_breakdown",
+      "text": "Very bad and worst. AC uninstall is very worst and they are lick my copper condenser and also they empty the whole gas . Work is very very bad. Not recommended any one"
+    },
+    {
+      "id": "you_05ec725bedff33",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "reactive_breakdown",
+      "text": "Bhai meri mano to urban company Mt lena ye warranty mante hi nhi hai , 1 saal me mere pani ka tds 5 aa gya but ye solution nikalne ke bajay customer ko convince krte hai ki koi issue hi nhi hai , main to fenk diya ise .. plzz don’t buy urba"
+    },
+    {
+      "id": "you_3f3a9867ea1f22",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "reactive_breakdown",
+      "text": "As it sits there still clearly leaking. 😆 🤣 😂 😹"
+    },
+    {
+      "id": "you_635563c8a1f558",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "reactive_breakdown",
+      "text": "urban company don't change the filters in warranty, even if it only running on 10% capacity"
+    },
+    {
+      "id": "you_9cf9de28c04f38",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "reactive_breakdown",
+      "text": "It was still leaking at the compression fitting"
+    },
+    {
+      "id": "you_fd70b769b765d9",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "reactive_breakdown",
+      "text": "I bought native m2 . worst product.i bought it before 15 days and it's not working since 5 days and their service is not good at all.they even refused for replacement.waste of money"
+    },
+    {
+      "id": "you_b7783c8e338c38",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "planned_routine",
+      "text": "How to check if Urban company's water purifier service is available in my location? Is there any direct link?"
+    },
+    {
+      "id": "you_77e73a00e3ca52",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "planned_routine",
+      "text": "Watching YouTube videos I purchased Urban Company 's Native RO M1. It's working but support from UC is worst. TDS controller doesn't work properly. For first few months TDS was 50-60, later TDS dropped to 20-25 means no minerals in water. W"
+    },
+    {
+      "id": "you_afde9e7e285074",
+      "field": "need_trigger",
+      "gold": "unclear",
+      "model": "planned_routine",
+      "text": "Main Mumbai se hu. Mere Ghar main BMC paani hai mujhe sirf UV water purifier chahie . Please sir aap mujhe suggest kare mujhe Urban company ka water purifier Lena chahiye kyunki Urban company main RO by default hai. Please suggest 🙏"
+    },
+    {
+      "id": "pla_cea966513c3013",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "true",
+      "text": "Dorcas was very good . Enjoyed her services . Will like to book her services again next time !"
+    },
+    {
+      "id": "pla_e80996eb299c00",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "true",
+      "text": "this is where you can get the home services you ever needed, will choose this company over and over again"
+    },
+    {
+      "id": "app_0bcf2106554e17",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "true",
+      "text": "Floors gleam after. My marble floors had a visible shine after the professional used the right cleaning solution"
+    },
+    {
+      "id": "pla_a2dbd38a2d1718",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "true",
+      "text": "Amazing service provider for us. Very very thanks got during Diwali, also rate is good. Just request Pl don't send small girls under 25 age, they aren't able to manage. I'm very happy, also got referral discount"
+    },
+    {
+      "id": "pla_dc2a4fd1b92d32",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "true",
+      "text": "Excellent job done by Ridoy and his team Salim ,Bappi,and Anshal,thank you very much. God bless"
+    },
+    {
+      "id": "pla_35f28de7e8b8fe",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "false",
+      "text": "price is very high and commercial services not available why"
+    },
+    {
+      "id": "pla_b9bd6c34b263f9",
+      "field": "nothing_went_wrong",
+      "gold": "false",
+      "model": "",
+      "text": "bakwaas bar-bar company ke phone Kar te hai 😡😡😡"
+    },
+    {
+      "id": "pla_b8174d992fb7e3",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "true",
+      "text": "very happy with the services all are so polite and professional thank you urban company"
+    },
+    {
+      "id": "you_3f3a9867ea1f22",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "false",
+      "text": "As it sits there still clearly leaking. 😆 🤣 😂 😹"
+    },
+    {
+      "id": "you_12c98e6e622335",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "true",
+      "text": "After going through the comments, I found many complaints and it seems unreliable. So I’ve decided not to join. I had good expectations as I thought UC was a good company"
+    },
+    {
+      "id": "you_9cf9de28c04f38",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "false",
+      "text": "It was still leaking at the compression fitting"
+    },
+    {
+      "id": "you_5f80d3a1fc5990",
+      "field": "nothing_went_wrong",
+      "gold": "",
+      "model": "false",
+      "text": "Maine AO smith isliye nahi liya kyu ki hot water meri requirement nahi thi. And muze nahi pata tha ki running cost long term mein kitni padegi. Again mere area mein TDS is always 500 ke paas ya upar rahta h. Filter ki life bhi high TDS mein"
+    }
+  ]
+}

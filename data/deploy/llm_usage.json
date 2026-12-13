@@ -1,0 +1,26 @@
+{
+  "extract": {
+    "calls": 3905,
+    "errors": 26,
+    "in_chars": 20792222,
+    "out_chars": 46017202,
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "themes": {
+    "calls": 9,
+    "errors": 1,
+    "in_chars": 95582,
+    "out_chars": 11856,
+    "provider": "gemini",
+    "model": "gemini-3.5-flash"
+  },
+  "insights": {
+    "calls": 31,
+    "errors": 24,
+    "in_chars": 186706,
+    "out_chars": 10328,
+    "provider": "gemini",
+    "model": "gemini-3.5-flash"
+  }
+}

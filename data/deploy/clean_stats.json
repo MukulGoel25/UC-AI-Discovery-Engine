@@ -1,0 +1,22 @@
+{
+  "raw": 210250,
+  "after_clean": 206367,
+  "duplicates_removed": 1311,
+  "foreign_flagged": 583,
+  "in_scope": 146959,
+  "company_docs": 0,
+  "by_source": {
+    "playstore": 139734,
+    "youtube": 62388,
+    "appstore": 4245
+  },
+  "by_family": {
+    "app_review": 143979,
+    "video": 62388
+  },
+  "by_lang": {
+    "en": 194517,
+    "hinglish": 10053,
+    "hi": 1797
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "n_train": 73381,
+  "coder": {
+    "gemini-3.1-flash-lite": 45764,
+    "gemini-3.5-flash-lite": 27037,
+    "gemini-3.5-flash": 580
+  },
+  "relevant": {
+    "n": 73381,
+    "acc": 0.861,
+    "macro_f1": 0.756,
+    "acc_at_conf": 0.877,
+    "coverage_at_conf": 0.954
+  },
+  "repeat_status": {
+    "n": 73381,
+    "acc": 0.564,
+    "macro_f1": 0.401,
+    "acc_at_conf": 0.656,
+    "coverage_at_conf": 0.52
+  },
+  "primary_theme": {
+    "n": 58238,
+    "acc": 0.702,
+    "macro_f1": 0.274,
+    "acc_at_conf": 0.863,
+    "coverage_at_conf": 0.561
+  },
+  "next_need_handler": {
+    "n": 73381,
+    "acc": 0.734,
+    "macro_f1": 0.158,
+    "acc_at_conf": 0.771,
+    "coverage_at_conf": 0.86
+  },
+  "need_trigger": {
+    "n": 73381,
+    "acc": 0.773,
+    "macro_f1": 0.548,
+    "acc_at_conf": 0.839,
+    "coverage_at_conf": 0.805
+  },
+  "nothing_went_wrong": {
+    "n": 46592,
+    "acc": 0.97,
+    "macro_f1": 0.938,
+    "acc_at_conf": 0.973,
+    "coverage_at_conf": 0.993
+  }
+}

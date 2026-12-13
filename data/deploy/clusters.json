@@ -1,0 +1,3439 @@
+{
+  "k": 40,
+  "n": 63853,
+  "clusters": [
+    {
+      "cluster": 36,
+      "size": 3222,
+      "w_size": 630.2860275259872,
+      "top_terms": [
+        "customer",
+        "experience",
+        "worst",
+        "booked",
+        "professional",
+        "cleaning",
+        "don",
+        "booking"
+      ],
+      "theme_mix": {
+        "T14_after_service_support": 0.291,
+        "T12_cancel_noshow": 0.279,
+        "T09_inconsistent_quality": 0.144
+      },
+      "repeat_mix": {
+        "did_not_return": 0.494,
+        "will_not_return": 0.439,
+        "unclear": 0.03,
+        "returned": 0.02
+      },
+      "source_mix": {
+        "playstore": 0.934,
+        "appstore": 0.044,
+        "youtube": 0.022
+      },
+      "examples": [
+        {
+          "id": "pla_bb1adce848e4fc",
+          "text": "I had a terrible experience with Urban Company. I booked a service, and despite waiting for hours, the technician never showed up. There was no proper communication from their team either. I had to follow up multiple times, only to be given vague answers and no clear resolution. Their lack of profes",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_a3ce068be37b60",
+          "text": "Extremely unprofessional services of Urban Company. No way to contact customer care and the professionals are 2 hours late and still no show",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_85b81e3e169d43",
+          "text": "Very poor experience with Urban Company. Payment was taken, but the work was not completed. Completely unprofessional service. I would not recommend using this app",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_b86dc404a5ba4b",
+          "text": "It's a horrible experience, Has booked for house cleaning service and the professional didn't reach our place even after a couple of hours. When I reach out to the professional he is simply saying service will be delayed. They did not even inform me until I reach out to them. And it's very hard to r",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_6dcc69d1cd1b69",
+          "text": "Very disappointing service from Urban Company. I booked a service slot in the morning, but the technician who arrived did not complete the work. Instead, the service was rescheduled, causing unnecessary delay and inconvenience. On top of that, I am now being asked to pay again. This is completely un",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_7e5fd9e335001b",
+          "text": "Very Disappointed with Urban Company...rates are usually higher than market rates, but still we are paying to get a hassle free service. But nowadays, reaching to their customer care has became a big task. Recently, I booked a plumber's service. But after his poor service, though they lodged a revis",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Experiencing professional no-shows and unreachable support",
+      "summary": "Customers face unannounced delays or missing technicians along with an inability to reach live customer care for resolution.",
+      "maps_to": "T12_cancel_noshow",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 24,
+      "size": 2991,
+      "w_size": 763.1269453307109,
+      "top_terms": [
+        "booking",
+        "customer",
+        "cancelled",
+        "booked",
+        "cancel",
+        "professional",
+        "worst",
+        "support"
+      ],
+      "theme_mix": {
+        "T12_cancel_noshow": 0.711,
+        "T14_after_service_support": 0.095,
+        "T11_slot_or_urgency": 0.066
+      },
+      "repeat_mix": {
+        "did_not_return": 0.558,
+        "will_not_return": 0.421,
+        "unclear": 0.012,
+        "returned": 0.007
+      },
+      "source_mix": {
+        "playstore": 0.817,
+        "appstore": 0.183
+      },
+      "examples": [
+        {
+          "id": "app_93046b001b076b",
+          "text": "Worst service ever. Very Worst, i had booked for the first time and until the booked time there was no update it just said by 6.45pm will assign a professional i waited for more than 20min it was still the i tried connecting to the support at the 3rd time they responded and inform saying sorry we ha",
+          "url": "https://apps.apple.com/in/app/id6743402816"
+        },
+        {
+          "id": "pla_4d2117b1e09ca4",
+          "text": "Bad experience. Booked 2 times. Time slot showed up 2 times. But keeps cancelling just before time saying that no staff available. This is pathetic. If you dont have service then please donot keep customers waiting by scheduling appointments and then cancelling later. I had to cancel my other appoin",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "app_f5069eb5d9ec29",
+          "text": "Worst experience. I booked my service four days ago with planned timing that I had to leave the next day for trip. But at the last moment, I see that the professional was not arriving, she was delayed. Then I tried contacting the customer service And they said that sorry for the inconvenience but th",
+          "url": "https://apps.apple.com/in/app/id1352802457"
+        },
+        {
+          "id": "pla_990a333a2789c5",
+          "text": "Pathetic service !!...they cancel in the last minute and don't give another booking slot same day. Once, they even didn't turn up for the slot which the professional canceled. Support is of no use, and their app also keeps hanging. Service has gone very bad in past few months. I am terribly disappoi",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_bab1ad6157f799",
+          "text": "very disappointing experience. The professional doesn't get assigned till the time of the service. more often than not, booking gets cancelled at the last minute. rescheduling or next booking slots for the day are also gone by that time. also, to mention, absolutely no customer support. unreliable a",
+          "url": "https://play.google.com/store/apps/details?id=com.company.pronto"
+        },
+        {
+          "id": "app_546babbff22334",
+          "text": "Help never arrives!!. Booked twice using the app, first time they cancelled on their own due to unavailability of the househelp after multiple calls and huge delay, second time right now again calling and waiting in the long wait time of call and after 1 hour still help doesnt arrived, if there are ",
+          "url": "https://apps.apple.com/in/app/id6743402816"
+        }
+      ],
+      "name": "Last minute booking cancellations and unassigned professionals",
+      "summary": "Customers experience last-minute cancellations, delays in assigning service professionals, and ineffective customer support.",
+      "maps_to": "T12_cancel_noshow",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 18,
+      "size": 2622,
+      "w_size": 686.466466611045,
+      "top_terms": [
+        "worst",
+        "customer",
+        "don",
+        "money",
+        "use",
+        "experience",
+        "pathetic",
+        "never"
+      ],
+      "theme_mix": {
+        "T12_cancel_noshow": 0.256,
+        "T14_after_service_support": 0.234,
+        "T15_app_booking_friction": 0.133
+      },
+      "repeat_mix": {
+        "did_not_return": 0.594,
+        "will_not_return": 0.376,
+        "unclear": 0.025,
+        "returned": 0.002
+      },
+      "source_mix": {
+        "playstore": 0.921,
+        "appstore": 0.079,
+        "youtube": 0.0
+      },
+      "examples": [
+        {
+          "id": "pla_cc4aa1accf9162",
+          "text": "worst app no service provided and no refund provided. don't use that app. no reply for ticket and customer care number also not working",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_89d52bb951e1f8",
+          "text": "Worst app worst services .. very unprofessional staff doing all cheat work with the company asking us to cancel the service ..very bad app n very bad service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_05764a08f44ca1",
+          "text": "Worst app ever. They fail to provide services and their customer care support is pathetic. Waste of time",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_cdbb9309cce910",
+          "text": "such a pathetic freaking worst app I have been used so far ....no support system , no service nothing , unnecessary deduction of charges ...professional just ask to reschedule their service then freaking nobody answers the call ... don't ever used it such a fake promising app that only sucks the mon",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_1da40ddfa6c1ca",
+          "text": "worst app and customer care service. Even after booking done and payment done nobody turns up for the assigned job. neither customer care nor the assigned person responded for the service. very pathetic service. Nobody responds in customer care. Don't believe this app and waste money",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_2112133dc1456c",
+          "text": "Worst app and unprofessional behaviour.i will never ever use this app and not recommend it.booked an appointment with got cancelled after booked time through half an hour earlier got a confirmation call",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Unresponsive customer support and unresolved issues",
+      "summary": "Customers experience severe friction due to non-existent customer care channels, missing chat support, and failed refund processing when services go wrong.",
+      "maps_to": "T14_after_service_support",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 22,
+      "size": 2454,
+      "w_size": 438.9827791125158,
+      "top_terms": [
+        "gas",
+        "technician",
+        "booked",
+        "repair",
+        "issue",
+        "warranty",
+        "experience",
+        "days"
+      ],
+      "theme_mix": {
+        "T14_after_service_support": 0.463,
+        "T09_inconsistent_quality": 0.183,
+        "T13_bill_shock_upsell": 0.172
+      },
+      "repeat_mix": {
+        "did_not_return": 0.509,
+        "will_not_return": 0.44,
+        "unclear": 0.022,
+        "returned": 0.012
+      },
+      "source_mix": {
+        "playstore": 0.972,
+        "appstore": 0.018,
+        "youtube": 0.01
+      },
+      "examples": [
+        {
+          "id": "pla_b1a2913103b63b",
+          "text": "Really bad experience with AC repairing, May 24 month I have used AC gas reparing service from urban & received six month warranty however within a 3 month again same issue received & same has fixed by urban under warranty & again afte 3 month faced same issue & I have again locked request for repar",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_8b643b39bc1001",
+          "text": "Very poor service and very unproffesional and untrained staff. First time i booked AC servicing and after few days i was strting facing issues , it happens never before when i call somecome for servicing. They told me time of second visit technician my Ac is under warranty covered but after the day ",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_75a24e74b4fc18",
+          "text": "worst services provided....my ac having issue of not cooling which was repaired by urban company technician now after few days same issue arise...there is no warranty claim and unable to contact with technician...please don't download very poor service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_9b8589e5f2b6a2",
+          "text": "The technician they provide for AC servicing name Prosenjit Mahato are totally fraud, At the time of servicing then don't even check the Gas . After servicing my AC is facing lot of problems even cooling is not done.. try to reach customer care a lot of time but the company is not even a customer ca",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_6bc486b6b6bb18",
+          "text": "Pathetic service, I took Ac service, which included repair service which cost me 2600. After the repair uc gave me 6 months warranty. But after few month the ac again didn't work. The company guy comes and says you'll have to change the compressor which will cost you around 8000. I called the custom",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_d84f43cf916aa3",
+          "text": "I want to share a very disappointed service by urban clap AC technicians. Even after paying a high amount of around 10 Thousand Rs for coil replacement and gas refilling I am facin constan water leakage from AC . Urban clap sent 4 technicians and they all accepted that something is wrong with coil r",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Recurring AC repair failures despite warranty coverage",
+      "summary": "Customers experience repeated AC cooling and leakage failures shortly after paid repairs and gas refilling.",
+      "maps_to": "T14_after_service_support",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 39,
+      "size": 2335,
+      "w_size": 558.3099535360348,
+      "top_terms": [
+        "booked",
+        "professional",
+        "booking",
+        "experience",
+        "customer",
+        "unprofessional",
+        "didn",
+        "worst"
+      ],
+      "theme_mix": {
+        "T12_cancel_noshow": 0.468,
+        "T09_inconsistent_quality": 0.243,
+        "T14_after_service_support": 0.11
+      },
+      "repeat_mix": {
+        "did_not_return": 0.497,
+        "will_not_return": 0.424,
+        "unclear": 0.035,
+        "returned": 0.028
+      },
+      "source_mix": {
+        "playstore": 0.874,
+        "appstore": 0.122,
+        "youtube": 0.004
+      },
+      "examples": [
+        {
+          "id": "pla_a42523dc0a8143",
+          "text": "Worst experience with yes madam... They have cancelled my booking 3-4 times just by saying beautician is not available.. This is very frustrating.. Why you show available slots at the time of booking when you can not provide the service.I have booked 3-4 days prior but still they just cancel the boo",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_44f3d7ed9d60a5",
+          "text": "very bad experience with yes madam. I booked services they have not assigning the professional on time, also always asked for reschedule after that as well they said professional not available..very bad servic",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "app_efc8910adf7b24",
+          "text": "Unprofessional behaviour by beautician on booking id WRBXWJNG0. had a very disappointing experience with the beautician assigned through your app. I had pre-booked and prepaid for the service, and the appointment timing was already confirmed. Despite this, I waited for over an hour and received no u",
+          "url": "https://apps.apple.com/in/app/id1352802457"
+        },
+        {
+          "id": "app_1c5eb765c97d5c",
+          "text": "Rude staff. Downloaded app .. added details to check for services .. got a call from a man to book appointment .. informed him not sure of date..he forced me to take appointment and advised me to change the slot upto 1 hour before treatment ..4 hours into it got call from beautician .. she asked me ",
+          "url": "https://apps.apple.com/in/app/id1352802457"
+        },
+        {
+          "id": "pla_b5930cca116a9a",
+          "text": "very unprofessional experience with yes madam. the professional called and said she will be late and then I get to know another professional is assigned and she calls up and says I don't have any product, so I am unable to come. why are bookings taken if you cannot provide service",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_28ea926958c1c8",
+          "text": "very poor experience. I am just fed up doing following up with yes madam. yesterday I scheduled a booking beautician said I will not come onwards today I booked again. 3 times, 3 different beauticians got assigned on different slots and calling me saying we don't have product, change the product ple",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        }
+      ],
+      "name": "Last-minute cancellations and rescheduling by beauticians",
+      "summary": "Customers face last-minute booking cancellations, unannounced delays, and forced slot changes from salon professionals.",
+      "maps_to": "T12_cancel_noshow",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 2,
+      "size": 2261,
+      "w_size": 588.7866193581875,
+      "top_terms": [
+        "customer",
+        "refund",
+        "money",
+        "booked",
+        "experience",
+        "fraud",
+        "paid",
+        "nobroker"
+      ],
+      "theme_mix": {
+        "T14_after_service_support": 0.416,
+        "T13_bill_shock_upsell": 0.194,
+        "T12_cancel_noshow": 0.142
+      },
+      "repeat_mix": {
+        "did_not_return": 0.579,
+        "will_not_return": 0.374,
+        "unclear": 0.027,
+        "returned": 0.014
+      },
+      "source_mix": {
+        "playstore": 0.852,
+        "appstore": 0.142,
+        "youtube": 0.006
+      },
+      "examples": [
+        {
+          "id": "pla_f6d9edd20228ff",
+          "text": "Totally waste and fake I booked one service and in 5 min the repair person called me he asked the problem and said that it's not related to him and he said to change the service and for this the app charged 200 rupees just for 5 min and I thought of changing the service I just ignored money but the ",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_894782faaa4159",
+          "text": "Worst experience ever. I booked morning 10 cleaning services it's showing 11 minutes. I paid 1439 rupees. And Im waiting waiting. 3pm they called and they said sorry. No cleaning service person available. I said send me my money back. They said 3day. I'm tryed again cleaning service it's again showi",
+          "url": "https://play.google.com/store/apps/details?id=com.nobroker.app"
+        },
+        {
+          "id": "pla_a92fb3238ee707",
+          "text": "pure cheating... pathetic customer service. I have booked water purifier service through app on 3 April. the technician charged 4200 rs while it's not showing in app. I have been following up with customer service from last 5 days with no response... they are cheat",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_0fded0eeca6a6c",
+          "text": "service is very poor. plz don't book any service from them. I booked for plumbing on 16th Jan and no service provider came till 17th Jan. no communication from team, then I am making calls to customer care after cancelling my service to refund my money till today the team is trying to refund my mone",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_ba6876fbbd564a",
+          "text": "Booked an electrician to repair the mixer grinder and it has been 3 days but nobody visited. Pathetic Service, Support team not supportive, Electrician not reachable. Fraud service blocked my money for 7 days without giving any services",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_e911d8eb598074",
+          "text": "I booked a chimney repair service. The professional came took chimney along with 1500 rs advance for repair. It's been a week, nobody came, no response from professional no response from customer support team. Highly unprofessional service. Clear case of fraud and theft. Post repeated requests nobod",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Financial disputes and service quality issues",
+      "summary": "Issues involving overcharging, refund delays, fraud, and poor quality of work leading to post-service damage.",
+      "maps_to": "T13_bill_shock_upsell",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 4,
+      "size": 2076,
+      "w_size": 684.4593741419953,
+      "top_terms": [
+        "location",
+        "available",
+        "book",
+        "option",
+        "customer",
+        "help",
+        "address",
+        "showing"
+      ],
+      "theme_mix": {
+        "T15_app_booking_friction": 0.543,
+        "T11_slot_or_urgency": 0.188,
+        "T14_after_service_support": 0.089
+      },
+      "repeat_mix": {
+        "did_not_return": 0.46,
+        "unclear": 0.274,
+        "will_not_return": 0.191,
+        "first_time": 0.031
+      },
+      "source_mix": {
+        "playstore": 0.942,
+        "appstore": 0.048,
+        "youtube": 0.01
+      },
+      "examples": [
+        {
+          "id": "pla_8312b667636497",
+          "text": "Using this service from last few years. Trying to book appointment since last 2 days but the app says, service is not available in my area🤯 Thought it must be technical error, so reinstall the app but no luck",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_77d2dc75c1342e",
+          "text": "Very bad experience. Whenever i want to book any service its showing we dont serve at your location. Even living at one of the prime location, its always showing the same. Cant rely on this app anymore eapecially for any salon services. Earlier i was used to book services at any location without any",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_29b02913746b0e",
+          "text": "useless app ,I have used this app earlier ,they provided service at my home ,now they are saying they don't provide service at same address",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_a2020f64362027",
+          "text": "Yesterday onwards I'm trying book for an appointment, the app shows no professional available. If professional why to launch service in the place",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_f89d60a7dddd81",
+          "text": "my area is showing no service in this locality but the person are doing job in my area and the app is not showing not available yet service in my location",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_dce6b493662cee",
+          "text": "The app keeps crashing and I am unable to make bookings. Also there's no customer care to call and talk. Really disappointed",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "App booking and location availability friction",
+      "summary": "Technical barriers preventing users from booking due to app crashes or inaccurate service availability status for their location.",
+      "maps_to": "T15_app_booking_friction",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 1,
+      "size": 2046,
+      "w_size": 405.7837268842967,
+      "top_terms": [
+        "worst",
+        "customer",
+        "experience",
+        "unprofessional",
+        "care",
+        "poor",
+        "professional",
+        "don"
+      ],
+      "theme_mix": {
+        "T12_cancel_noshow": 0.343,
+        "T14_after_service_support": 0.323,
+        "T09_inconsistent_quality": 0.187
+      },
+      "repeat_mix": {
+        "did_not_return": 0.564,
+        "will_not_return": 0.416,
+        "unclear": 0.015,
+        "will_return": 0.002
+      },
+      "source_mix": {
+        "playstore": 0.957,
+        "appstore": 0.04,
+        "youtube": 0.002
+      },
+      "examples": [
+        {
+          "id": "pla_97ba8d0f112350",
+          "text": "worst customer service. the booked professional will not come and customer service people will keep rescheduling the booking. total waste of money",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_3afe324f3ebb2a",
+          "text": "worst app ever, worst professional they have hired, don't book their service ever",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_a434a2086b2a64",
+          "text": "Not communicating to customer, worst service ever, no expertise, finishing in work, waste of money",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ea5d20c9ce2cc9",
+          "text": "Very bad experience... Service is not provided as per the scheduled timings and experienced very unprofessional behaviour with the customer care",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_bbe6b3a8f02af3",
+          "text": "worst experience, booked a service, 3 days prior, no one came and I called to professional and they said thy r not coming, waste of time, don't use this app",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_993c00b58bf1de",
+          "text": "very bad service. just taking booking and money not assigning expert on time",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        }
+      ],
+      "name": "Unprofessional conduct and scheduling friction",
+      "summary": "Repeated complaints regarding unprofessional behavior, last-minute rescheduling, and lack of communication from professionals.",
+      "maps_to": "T12_cancel_noshow",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 33,
+      "size": 1947,
+      "w_size": 455.2588691086162,
+      "top_terms": [
+        "don",
+        "money",
+        "work",
+        "customer",
+        "people",
+        "professionals",
+        "professional",
+        "worst"
+      ],
+      "theme_mix": {
+        "T09_inconsistent_quality": 0.249,
+        "T14_after_service_support": 0.195,
+        "T12_cancel_noshow": 0.164
+      },
+      "repeat_mix": {
+        "did_not_return": 0.527,
+        "will_not_return": 0.377,
+        "unclear": 0.072,
+        "returned": 0.011
+      },
+      "source_mix": {
+        "playstore": 0.94,
+        "appstore": 0.049,
+        "youtube": 0.011
+      },
+      "examples": [
+        {
+          "id": "pla_a48d1fcbf214ae",
+          "text": "pathetic services and staff. no value for time and money. instead just look for services near you. these guys are very unprofessional",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_22460f5fe7b468",
+          "text": "very much poor service. company is looting customer as well professional. no ethics without your knowledge they will change professional. very much poor service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c202ac3e9cb9e0",
+          "text": "their service became garbage as time passed. now they get money and refund saying no. professional available. I think workers left them. uninstalling",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "app_573021d88f99b5",
+          "text": "Pathetic service. Pathetic , unprofessional people they have kept, who doesn’t even know how to do proper threading and that abuse you and leave mid way before completing job . No help from support team",
+          "url": "https://apps.apple.com/in/app/id1032480595"
+        },
+        {
+          "id": "pla_f53ed47d665cab",
+          "text": "Their professionals are not trained properly. Do not carry complete machines and equipments. Overly priced. Extremely disappointed with the services",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_28e131fc05e568",
+          "text": "worst service.. they are not loyal to old customers. Their only intention is to make money with unprofessional people. Professionals are not well trained and they are not concerned about customers time",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        }
+      ],
+      "name": "Untrained professionals, work quality issues, and rescheduling",
+      "summary": "Customers report bad service experiences caused by unpunctual or untrained professionals, improper work, and mid-job cancellations.",
+      "maps_to": "T09_inconsistent_quality",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 11,
+      "size": 1843,
+      "w_size": 584.8287911754396,
+      "top_terms": [
+        "don",
+        "customer",
+        "available",
+        "support",
+        "care",
+        "money",
+        "worst",
+        "contact"
+      ],
+      "theme_mix": {
+        "T14_after_service_support": 0.309,
+        "T12_cancel_noshow": 0.18,
+        "T11_slot_or_urgency": 0.145
+      },
+      "repeat_mix": {
+        "did_not_return": 0.472,
+        "will_not_return": 0.336,
+        "unclear": 0.153,
+        "uncertain": 0.014
+      },
+      "source_mix": {
+        "playstore": 0.986,
+        "youtube": 0.008,
+        "appstore": 0.006
+      },
+      "examples": [
+        {
+          "id": "pla_5a4f9b1f877657",
+          "text": "worst service ever.....no response from the coustomer service and not at all worthy enough to claim that they have coustomer service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_179e4db56ac1f5",
+          "text": "they cancelled my service and not refunded my money.......bad service customer care even not talk to customer",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_40a47c0c4d94cc",
+          "text": "no customer care worst service ever experienced... my booking got cancelled and there is no support to help",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c6963134c5030b",
+          "text": "worst service ever... their contacts are not reachable... I have booked my service but they are getting soo late",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_42ae5d3bf5080e",
+          "text": "disappointing service as the service has, been cancelled by self.. no option to talk to any agent.. worst",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_565800eb474602",
+          "text": "the worst service they are providing. they doesn't have option to call. its was worst experience. don't go with it",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Lack of customer support during cancellations",
+      "summary": "Customers face service cancellations or delays and cannot reach customer care for refunds or help.",
+      "maps_to": "T14_after_service_support",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 15,
+      "size": 1814,
+      "w_size": 2654.0263826308174,
+      "top_terms": [
+        "madam",
+        "experience",
+        "professional",
+        "work",
+        "massage",
+        "facial",
+        "relaxing",
+        "polite"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.954,
+        "T17_planned_habit": 0.02,
+        "T10_same_pro_unavailable": 0.01
+      },
+      "repeat_mix": {
+        "will_return": 0.442,
+        "returned": 0.24,
+        "uncertain": 0.164,
+        "first_time": 0.095
+      },
+      "source_mix": {
+        "playstore": 0.888,
+        "appstore": 0.106,
+        "youtube": 0.006
+      },
+      "examples": [
+        {
+          "id": "pla_a24503f9f34252",
+          "text": "⭐⭐⭐⭐⭐ I had a wonderful experience with Yes Madam. The service was excellent, and the professional was punctual, polite, and highly skilled. She maintained proper hygiene throughout the service and ensured everything was done perfectly. I am very happy with the overall experience and would definitel",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_cb71ec601c61fc",
+          "text": "Had a wonderful experience with the Yes Madam service! The beautician was very polite, friendly and professional. She did the facial with great care and made me feel very comfortable throughout the session. I really appreciate her dedication, hygiene and the quality of her work. Very happy with the ",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_b5371f474d5d17",
+          "text": "I had a really great experience with Deeksha from Yes Madam. She was very professional, polite, and made me feel comfortable throughout the service. She did her work very carefully and neatly, and the results were amazing. My skin felt refreshed and glowing after the session. I truly appreciate her ",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_ded629fce75af4",
+          "text": "service review Anjana singh ma'am did a great job. loved the experience she is very professional and hygiene. over all loved the time with yes madam",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_60cd3c7f53a55d",
+          "text": "⭐⭐⭐⭐⭐ Excellent Service by Yes Madam! I had booked manicure, pedicure, waxing, and head massage with Deepali Tupe, and I am extremely happy with the service. She was very polite, professional, cooperative, and gentle throughout the session. She did each service with great care and attention to detai",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "app_c8c76b2a3e94d5",
+          "text": "Great Experience with Yes Madam!. Had a really good experience with Yes Madam. Shobhani Kashyap provided excellent service. The waxing, facial and threading were done perfectly. She was polite, professional and very well-behaved. Completely satisfied with the service. Thank you, Yes Madam!\"",
+          "url": "https://apps.apple.com/in/app/id1352802457"
+        }
+      ],
+      "name": "Delight with professional beauty and wellness services",
+      "summary": "Customers express strong delight over punctual, polite, and hygienic salon and massage professionals providing comfortable home care.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 30,
+      "size": 1765,
+      "w_size": 2728.208397769301,
+      "top_terms": [
+        "excellent",
+        "great",
+        "best",
+        "reasonable",
+        "price",
+        "quality",
+        "prompt",
+        "quick"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.835,
+        "T08_price_value": 0.067,
+        "T17_planned_habit": 0.048
+      },
+      "repeat_mix": {
+        "unclear": 0.422,
+        "will_return": 0.33,
+        "returned": 0.18,
+        "first_time": 0.04
+      },
+      "source_mix": {
+        "playstore": 0.983,
+        "appstore": 0.017
+      },
+      "examples": [
+        {
+          "id": "pla_5712bef42edd51",
+          "text": "very good service and customer care",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_f120a6b7641b09",
+          "text": "very good service and excellent service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_e505acc2785fa4",
+          "text": "very good service and customer support",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_2d650f6a6597b6",
+          "text": "very good service satisfied with the service",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_0786a3a9f1859a",
+          "text": "very good service. best rate",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_71b601e46c2d89",
+          "text": "great service and good professionals",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        }
+      ],
+      "name": "High satisfaction with prompt service and pricing",
+      "summary": "Customers express strong satisfaction with prompt service delivery, professional conduct, and reasonable rates.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 8,
+      "size": 1716,
+      "w_size": 376.89460034135595,
+      "top_terms": [
+        "customer",
+        "support",
+        "chat",
+        "care",
+        "bot",
+        "contact",
+        "help",
+        "number"
+      ],
+      "theme_mix": {
+        "T14_after_service_support": 0.659,
+        "T12_cancel_noshow": 0.128,
+        "T15_app_booking_friction": 0.117
+      },
+      "repeat_mix": {
+        "did_not_return": 0.47,
+        "will_not_return": 0.347,
+        "unclear": 0.165,
+        "returned": 0.01
+      },
+      "source_mix": {
+        "playstore": 0.95,
+        "appstore": 0.044,
+        "youtube": 0.005
+      },
+      "examples": [
+        {
+          "id": "pla_eb0cb936644785",
+          "text": "Horrible customer care support. You won't be able to either chat or call to customer care. Only AI generated customer service that is too horrible",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c186f6ee908617",
+          "text": "no customer service contact, and the AI chat bot is not at all helpful..the service got auto cancelled and charges were also applied. worst experice ever",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_b6f5b73affaa68",
+          "text": "Poor customer service with no option to speak to representative to solve issues. Only chat bot",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_73eb934754ae0f",
+          "text": "very pathetic service, no customer care service first you have to chat with bot. If service starts wrongly nothing can be done by these people's. very lazy and no support for anything. poor service",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "app_eee3ee022f6aac",
+          "text": "Pathetic customer support. Ai bot not able to solve queries, no calling number for customer care. Professionals are always late",
+          "url": "https://apps.apple.com/in/app/id6743402816"
+        },
+        {
+          "id": "pla_a2e2772f3b33ce",
+          "text": "Unable to contact customer care.. The automated bot chat is not helpful at all.. the app keeps crashing till the time you reach the step to speak to customer care!",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Inability to Reach Human Support Beyond AI Chatbot",
+      "summary": "Customers experience severe friction trying to resolve service issues due to unhelpful automated AI chatbots and lack of direct call options.",
+      "maps_to": "T14_after_service_support",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 12,
+      "size": 1704,
+      "w_size": 663.5619822914033,
+      "top_terms": [
+        "cleaning",
+        "bathroom",
+        "clean",
+        "booked",
+        "cleaned",
+        "work",
+        "experience",
+        "person"
+      ],
+      "theme_mix": {
+        "T09_inconsistent_quality": 0.451,
+        "T14_after_service_support": 0.184,
+        "T12_cancel_noshow": 0.065
+      },
+      "repeat_mix": {
+        "did_not_return": 0.462,
+        "will_not_return": 0.345,
+        "unclear": 0.126,
+        "returned": 0.029
+      },
+      "source_mix": {
+        "playstore": 0.912,
+        "appstore": 0.056,
+        "youtube": 0.032
+      },
+      "examples": [
+        {
+          "id": "pla_57b5a451016610",
+          "text": "very unprofessional services bathroom cleaner not done their job in perfection I paid extra to book the professional for House cleaning still this company rescheduled. I will not recommend this company to anyone",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ab174053227f4a",
+          "text": "Poor Service: Bathroom Cleaning was not done properly. I could wipe the tile stains on normal hands Post cleaning. Very bad service and the technician visited last time was much better. Pls remove such people from UC. I felt its an absolute waste of monkey. Customer care is another pain - No respons",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_02ec9ee9c336b7",
+          "text": "Totally bad service .I booked toilet cleaning service the person coming for service have nothing liquid material and no instruments",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_4ff160d348b225",
+          "text": "Worst service ever.In service details I can see that stains will be removed in bathroom but in actual they say stains cannot be removed",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_5235f66c67062a",
+          "text": "It's a worst experience for me.I booked for 2 bathroom cleanings and price was too high. But waste of money. Not a professionals and the work was too worst. Please recruit some professionals to do the work perfectly",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_246941ae159c0a",
+          "text": "Unprofessional service, worker said that there was electric current in the bathroom and refused to work. We checked the bathroom in front of the worker there was no electric current, same scrub was used in kitchen and bathroom. Machine was not used for bathroom cleaning, I paid for the machine clean",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Inadequate bathroom cleaning and missing tools",
+      "summary": "Customers report poor bathroom cleaning quality, incomplete stain removal, and professionals lacking standard cleaning equipment.",
+      "maps_to": "T09_inconsistent_quality",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 13,
+      "size": 1703,
+      "w_size": 316.85810202116727,
+      "top_terms": [
+        "worst",
+        "experience",
+        "customer",
+        "poor",
+        "money",
+        "pathetic",
+        "unprofessional",
+        "waste"
+      ],
+      "theme_mix": {
+        "T09_inconsistent_quality": 0.373,
+        "T14_after_service_support": 0.264,
+        "T08_price_value": 0.115
+      },
+      "repeat_mix": {
+        "did_not_return": 0.549,
+        "will_not_return": 0.371,
+        "unclear": 0.072,
+        "uncertain": 0.006
+      },
+      "source_mix": {
+        "playstore": 0.98,
+        "appstore": 0.015,
+        "youtube": 0.005
+      },
+      "examples": [
+        {
+          "id": "pla_f101103cbb529a",
+          "text": "very bad service and customer service also very poor",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_2b1c44facc27ca",
+          "text": "very bad service. the service is very very much bad 👎",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_d37c81e717a8bc",
+          "text": "Very bad and pathetic service unprofessional behavior",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_72e1fc22fb85c6",
+          "text": "very bad experience ..worst customer care support",
+          "url": "https://play.google.com/store/apps/details?id=com.nobroker.app"
+        },
+        {
+          "id": "pla_da44f34d8d8b32",
+          "text": "very bad experience, service is very bad",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_29b4bb55f26e68",
+          "text": "Worst service please don't take any service please",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Generic poor service experience and support",
+      "summary": "Customers voice strong dissatisfaction regarding overall bad service quality, unprofessionalism, and poor customer care.",
+      "maps_to": "T99_other",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 23,
+      "size": 1695,
+      "w_size": 2742.042187664234,
+      "top_terms": [
+        "work",
+        "cleaning",
+        "professional",
+        "job",
+        "excellent",
+        "polite",
+        "experience",
+        "great"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.919,
+        "T17_planned_habit": 0.047,
+        "T14_after_service_support": 0.006
+      },
+      "repeat_mix": {
+        "will_return": 0.474,
+        "returned": 0.256,
+        "unclear": 0.104,
+        "first_time": 0.097
+      },
+      "source_mix": {
+        "playstore": 0.939,
+        "appstore": 0.056,
+        "youtube": 0.005
+      },
+      "examples": [
+        {
+          "id": "pla_b27b72653a3e1a",
+          "text": "Thank you so much, Urban Company, for your excellent response and customer care. I am very happy with the service provided today. The service professional who visited my home was polite, professional, and did an excellent job. His communication was also very good, and he completed the work in a sati",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_e0dc6a9ff1e664",
+          "text": "Hello Urban Team, I had a very good experience with your service. The professional you sent was highly skilled and very professional. He was focused on his work, spoke politely, completed the job efficiently, and cleaned everything properly. After finishing, he even thanked me before leaving, which ",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c6686095af03b7",
+          "text": "Dear Urban Company Team, I recently availed of your washing machine repair service and am thoroughly impressed with the quality of work. The technician was skilled, professional, and ensured everything was handled efficiently. I would gladly rate the service highly and recommend it to others. Keep u",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_58548805291d69",
+          "text": "⭐⭐⭐⭐⭐ Excellent AC service! The technician was polite, professional, and completed the work properly. I am very satisfied with the service. Highly recommended. Thank you, Urban company",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ba3a03b2355dad",
+          "text": "Excellent job done by Mr.Service person. He has done 💯 genuine deep cleaning in our split a.c and now it works fine. During his visit , he had a polite and calm explanation about A.C usages. I am recommending to everyone for Urban companies to any kind of services . Urban company doing excellent wor",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_3ddc17ab60341b",
+          "text": "Great experience with the service. The staff was professional, polite, and completed the work perfectly. Very satisfied with Urban Company. ⭐⭐⭐⭐⭐",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Punctual and skilled execution of appliance servicing",
+      "summary": "Customers report positive service experiences with punctual, polite professionals delivering quality repairs and cleaning.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 28,
+      "size": 1660,
+      "w_size": 492.5408476021316,
+      "top_terms": [
+        "charges",
+        "charge",
+        "price",
+        "extra",
+        "high",
+        "amount",
+        "charging",
+        "pay"
+      ],
+      "theme_mix": {
+        "T08_price_value": 0.512,
+        "T13_bill_shock_upsell": 0.339,
+        "T07_small_job_mismatch": 0.041
+      },
+      "repeat_mix": {
+        "did_not_return": 0.443,
+        "will_not_return": 0.341,
+        "unclear": 0.177,
+        "returned": 0.017
+      },
+      "source_mix": {
+        "playstore": 0.943,
+        "appstore": 0.042,
+        "youtube": 0.015
+      },
+      "examples": [
+        {
+          "id": "pla_f2168fa4ab3f97",
+          "text": "Very deceptive charging practice.. at payment check out time, Taxes n fees are levied in addition to the original price shown for particular service, which is without discount. Even after taking membership, single time normal AC service at Rs 525 is not worth. Local guys do it at 300-350/-. So I am ",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ca162f6ff085b2",
+          "text": "The app is really expensive in this already crippled inflation the charges are too high i have paid Rs.266 just to tight the hinges 79 for two and one extra hinges again 79 plus 99 visiting charges and other taxes. I would not recommend this app and advise to moved to local vendors and workers",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_52ffa086c6b95e",
+          "text": "Urban Company is getting too greedy these days! ₹249 just to fix a tap, plus ₹99 for the person to come, along with taxes? Almost ₹370 just to fix a tap is absolutely ridiculous! What exactly are you trying to do with these charges? I think it’s high time you relook at your pricing because this is s",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_7a2a3bc0069817",
+          "text": "Prices are a scam here! when you add services and on checkout see the breakdown cost it's obnoxious!! You have to pay service charge, product charges-Fine. But they also charge SEPARATELY for professional fee, time slot fee, disposing fee, and travel fee?!?! Like so much additional cost for basic se",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_bde2f07725957a",
+          "text": "Very disappointing experience. The app is charging an extra ₹150 in the name of a surcharge, which feels completely unfair to customers. Hidden charges like this reduce trust and make the booking experience frustrating. Please be transparent with pricing instead of adding unnecessary extra fees",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_b25e1b418b7ca8",
+          "text": "Useless apps service they are just charging for repair which is not done and telling me to do it it will costs more than the item price then what is the point of taking the service charges. I understand the charge of technician visit which is fine . But if the work is not done then what is the point",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Unexpected checkout fees and high service charges",
+      "summary": "Customers express frustration over hidden fees, platform surcharges, and high extra costs added during payment.",
+      "maps_to": "T13_bill_shock_upsell",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 27,
+      "size": 1579,
+      "w_size": 1934.6413743881653,
+      "top_terms": [
+        "home",
+        "easy",
+        "booking",
+        "needs",
+        "pro",
+        "cleaning",
+        "experience",
+        "help"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.707,
+        "T17_planned_habit": 0.186,
+        "uncertain": 0.044
+      },
+      "repeat_mix": {
+        "returned": 0.33,
+        "will_return": 0.305,
+        "unclear": 0.132,
+        "first_time": 0.122
+      },
+      "source_mix": {
+        "playstore": 0.928,
+        "appstore": 0.071,
+        "youtube": 0.001
+      },
+      "examples": [
+        {
+          "id": "pla_d914bbd828ce03",
+          "text": "Excellent Service and User Friendly App. I've had a great experience using Home Needs Pro.The app is very easy to navigate and Booking home services is quick and hassle free.From plumbing to cleaning every professional I've hired through the app has been punctual,skilled,and polite.Its a huge relief",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_eacf854e58ff10",
+          "text": "Really useful app for home services 😊 I booked a cleaning service and the experience was smooth. The app interface is simple and easy to use. I also liked the quick response and professional support. Recommended for anyone looking for trusted home services",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_ef7b1351995914",
+          "text": "This app is honestly one of the best apps I’ve used for home services. Booking is super easy and fast, and the professionals always arrive on time and behave very politely. I recently booked a cleaning service and the work was excellent — everything looked fresh and spotless afterward. The app inter",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_30864d3815d876",
+          "text": "I had a great experience using the Home Needs Pro: Home Services app. It makes booking home services very easy and convenient. The professionals are punctual, skilled, and polite. The app interface is simple to use, and the service quality is reliable. Highly recommended for quick and hassle-free ho",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_74d1d178564185",
+          "text": "I tried Home Needs Pro for a few minutes and found it very easy to use. Booking home cleaning services was quick, and the interface feels smooth, helpful, and trustworthy. Great experience! recommend this app 🥰",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_e33494ec7d73d4",
+          "text": "\"This app is very useful for booking trusted home services quickly. I tried cleaning and repair services, and the professionals were skilled and punctual. The booking process is simple, and prices are reasonable. It saves time and effort by providing doorstep services. Overall, a reliable and conven",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        }
+      ],
+      "name": "Easy app booking and reliable home services",
+      "summary": "Customers express high satisfaction with the user-friendly booking interface and punctual, professional service.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 6,
+      "size": 1565,
+      "w_size": 2564.3819923459064,
+      "top_terms": [
+        "excellent",
+        "work",
+        "professional",
+        "experience",
+        "best",
+        "clap",
+        "great",
+        "recommend"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.806,
+        "T17_planned_habit": 0.128,
+        "T08_price_value": 0.019
+      },
+      "repeat_mix": {
+        "returned": 0.41,
+        "will_return": 0.305,
+        "unclear": 0.171,
+        "first_time": 0.063
+      },
+      "source_mix": {
+        "playstore": 0.969,
+        "appstore": 0.015,
+        "youtube": 0.015
+      },
+      "examples": [
+        {
+          "id": "pla_7307ef017538b6",
+          "text": "Urban company Excellent service. 👍",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_e3630382526ef9",
+          "text": "very good service and on time service given by urban company 👏 ❤️",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_29e139aac0cc8a",
+          "text": "Nice services provided at a genuine rate by Urban company. All the very best UC",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_896dcf350dff83",
+          "text": "Very good Service in a very professional way. Thanks Urban Company for your Services",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_3e584c91c85d7a",
+          "text": "Very Excellent service in all features. Thanks to Urban company",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ac9a3db35df9d8",
+          "text": "urban company is excellent service thank you so much urban company this service is I am so 😊😊",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Satisfied Customers Praising Timely Professional Service",
+      "summary": "Customers express general satisfaction and delight with high-quality, professional, and on-time service delivery.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 29,
+      "size": 1543,
+      "w_size": 1950.4825555619263,
+      "top_terms": [
+        "work",
+        "professional",
+        "help",
+        "customer",
+        "great",
+        "cleaning",
+        "need",
+        "better"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.299,
+        "T08_price_value": 0.124,
+        "T09_inconsistent_quality": 0.091
+      },
+      "repeat_mix": {
+        "unclear": 0.335,
+        "returned": 0.279,
+        "will_return": 0.159,
+        "did_not_return": 0.086
+      },
+      "source_mix": {
+        "playstore": 0.924,
+        "appstore": 0.064,
+        "youtube": 0.013
+      },
+      "examples": [
+        {
+          "id": "pla_d7cc1b5df528ef",
+          "text": "This app made life a lot easier. Can avail service from anywhere. Need to shell out slightly more money. But, it is acceptable when compared with convenience we get 😊. One suggestion is the service professional should be able to speak and communicate in local language. This will make it much more be",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_f76085ebe37960",
+          "text": "The app is convenient and offers many service options, but customer support could be better. The cleaner arrived late, although the work itself was good. Pricing is reasonable, but I wish communication was clearer. This is very trusted app ❤️😊",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_a6c41cf9a4fa7b",
+          "text": "Device wasn't working properly from past week, but when i approached UC customer service it was on time and very responsive, Good team work.Just Needs to focus on giving own technicians rather than allowing/suggesting third party services",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_fc1cf4cfc5386c",
+          "text": "Amazing experience. Workers are extremely professional and polite. It is completely safe and also cheap. Highly satisfied with the service.❤️. But some services are not always available.please look into the matter",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c761ef4e7228b9",
+          "text": "I found service of insta help & salon very useful. Experts are polite& hardworking. But need more training for uniform performance however at personal level everyone was efficient. It's plus point to choose favourite expert compared to other house help services. fees are nominal for this. Company of",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "app_7407f81619a466",
+          "text": "Positive Feedback. I have, after a long while of using other service providers, decided to use the services of Pronto (as a compulsion because of the available slot that I wanted). On all the ocassions so far, the staff that have come were courteous and helpful….While good work and timely visit has ",
+          "url": "https://apps.apple.com/in/app/id6743402816"
+        }
+      ],
+      "name": "Positive service satisfaction with minor feature feedback",
+      "summary": "Users appreciate the quality and polite professionals while sharing suggestions for support and options.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 25,
+      "size": 1520,
+      "w_size": 499.55468405613897,
+      "top_terms": [
+        "slots",
+        "slot",
+        "available",
+        "book",
+        "booking",
+        "days",
+        "booked",
+        "don"
+      ],
+      "theme_mix": {
+        "T11_slot_or_urgency": 0.606,
+        "T12_cancel_noshow": 0.234,
+        "T15_app_booking_friction": 0.081
+      },
+      "repeat_mix": {
+        "did_not_return": 0.526,
+        "will_not_return": 0.412,
+        "unclear": 0.039,
+        "returned": 0.008
+      },
+      "source_mix": {
+        "playstore": 0.902,
+        "appstore": 0.097,
+        "youtube": 0.001
+      },
+      "examples": [
+        {
+          "id": "pla_f92a2c4101169c",
+          "text": "Pathetic experience, I had booked a slot and after 3 days they telling me to book a new slot because the professional is not available. Don't even try to book services from this app",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_68170d94a805f2",
+          "text": "Booking never confirmed on this app day before yesterday assigned slot is cancelled due to high demand why we are already booked more than 24 hrs they automatically cancelled end time worst app waste of money, I have purchased there passes my money waste",
+          "url": "https://play.google.com/store/apps/details?id=com.company.pronto"
+        },
+        {
+          "id": "pla_ca6b5080af303c",
+          "text": "I was trying to book a service since 2 days. But the app was unable to forward a request saying \"The slot is not available, we will notify you when the slot ll be available\". How poor & irresponsible response this was..! Couldn't book a service slot in 2 days ?? This is totally unexpected- such a hu",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "app_7f917c5f2f55e9",
+          "text": "No slots available. There is never a slot available, in morning or even in afternoon! Whenever you open an app, only one two slots are available that too on extra payment and odd times. Purchasing their 3 in 1 pass was my biggest mistake, now i am not able to book even half hour service as there is ",
+          "url": "https://apps.apple.com/in/app/id6743402816"
+        },
+        {
+          "id": "pla_8c5777bf7e439a",
+          "text": "Having very poor and bad experience that I have been trying to book cleaning service slot from months and they don't have any active slots available. Everytime I check, they show only available slots with surged prices. This app has now got worse day by day",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_9c014a8234ecb2",
+          "text": "Unable to find a slot. Before buying a pass it showed availability of slots. After buying the plan every time it is showing no available slots. I have been trying to book for the past 3 days. Customer Support is useless. I asked them to extend the pass as slots are not available. They are asking to ",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        }
+      ],
+      "name": "Unavailability of booking slots and unexpected cancellations",
+      "summary": "Customers report difficulty finding open time slots and experience sudden cancellations after booking.",
+      "maps_to": "T11_slot_or_urgency",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 26,
+      "size": 1503,
+      "w_size": 551.5124870110968,
+      "top_terms": [
+        "available",
+        "slots",
+        "don",
+        "area",
+        "never",
+        "work",
+        "option",
+        "location"
+      ],
+      "theme_mix": {
+        "T11_slot_or_urgency": 0.289,
+        "T15_app_booking_friction": 0.169,
+        "T14_after_service_support": 0.142
+      },
+      "repeat_mix": {
+        "did_not_return": 0.464,
+        "unclear": 0.271,
+        "will_not_return": 0.229,
+        "uncertain": 0.014
+      },
+      "source_mix": {
+        "playstore": 0.977,
+        "youtube": 0.014,
+        "appstore": 0.009
+      },
+      "examples": [
+        {
+          "id": "pla_1ad18a1fada60d",
+          "text": "waste of money , no professionals are sent",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_143520f70ce9f2",
+          "text": "Not getting through to request for repair",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c27ea61df92ded",
+          "text": "Incorrect ETAs at the time of booking, no human support available",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_5c015d81d71edf",
+          "text": "Unprofessional AAP, not provide service on time",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_45aff30272cda7",
+          "text": "Uninstalled it..no service in Nagpur",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_a0433bc82028ab",
+          "text": "No technician available in my area",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Lack of service availability in specific locations",
+      "summary": "Users face issues finding available service professionals in their city or geographical area.",
+      "maps_to": "T11_slot_or_urgency",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 3,
+      "size": 1471,
+      "w_size": 2034.5504119428283,
+      "top_terms": [
+        "excellent",
+        "lucknow",
+        "sayeeda",
+        "madam",
+        "experience",
+        "begum",
+        "best",
+        "work"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.984,
+        "T17_planned_habit": 0.007,
+        "T10_same_pro_unavailable": 0.003
+      },
+      "repeat_mix": {
+        "unclear": 0.407,
+        "will_return": 0.219,
+        "uncertain": 0.184,
+        "returned": 0.133
+      },
+      "source_mix": {
+        "playstore": 0.978,
+        "appstore": 0.022
+      },
+      "examples": [
+        {
+          "id": "pla_7887dd5f0bbe54",
+          "text": "very good service given by Rumjhum Yes Madam",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_d314e0adb432a9",
+          "text": "amazing service by Nisha, highly appreciated 👍",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_547cb6957b6085",
+          "text": "Best service by Ujwala didi .. Thank you so much ❤️",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_b1438111d99dc3",
+          "text": "Meena suraywanshi very nice service",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_ec758e51ee990f",
+          "text": "i got fabulous service by Deeksha. very polite and experienced",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_cc17cc1130c027",
+          "text": "kajal maddheshiya She provides very good service, I am so happy",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        }
+      ],
+      "name": "Positive service experience and professional recognition",
+      "summary": "Customers expressing high satisfaction and trust in specific professionals after a successful service delivery.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 32,
+      "size": 1417,
+      "w_size": 2165.9411514110857,
+      "top_terms": [
+        "excellent",
+        "work",
+        "great",
+        "experience",
+        "professional",
+        "staff",
+        "satisfied",
+        "polite"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.917,
+        "T17_planned_habit": 0.053,
+        "T08_price_value": 0.015
+      },
+      "repeat_mix": {
+        "will_return": 0.377,
+        "unclear": 0.272,
+        "returned": 0.186,
+        "uncertain": 0.102
+      },
+      "source_mix": {
+        "playstore": 0.965,
+        "appstore": 0.035
+      },
+      "examples": [
+        {
+          "id": "pla_5909d4ed696605",
+          "text": "awesome service. professional is very polite and had a great experience",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_fa1bbe991c690f",
+          "text": "excellent service with proper skill,very much appreciated",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_1d8ff7df9b0882",
+          "text": "very nice service and very good satisfaction excellent service. very good satisfaction",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_d60999b2cc7d4c",
+          "text": "excellent service and very good job",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_e94b11eb8cfc3b",
+          "text": "awesome staff n amazing service... so delighted with the results",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_fd6ce6706fff85",
+          "text": "service nicely done and very polite and good behavior",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        }
+      ],
+      "name": "Delight with polite staff and job quality",
+      "summary": "Customers share positive experiences focused on polite professional behavior, timely work, and excellent skill execution.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 9,
+      "size": 1326,
+      "w_size": 429.5323928522447,
+      "top_terms": [
+        "worst",
+        "use",
+        "customer",
+        "don",
+        "available",
+        "support",
+        "useless",
+        "working"
+      ],
+      "theme_mix": {
+        "T15_app_booking_friction": 0.49,
+        "T14_after_service_support": 0.127,
+        "T11_slot_or_urgency": 0.094
+      },
+      "repeat_mix": {
+        "did_not_return": 0.457,
+        "unclear": 0.306,
+        "will_not_return": 0.211,
+        "first_time": 0.013
+      },
+      "source_mix": {
+        "playstore": 0.983,
+        "appstore": 0.016,
+        "youtube": 0.002
+      },
+      "examples": [
+        {
+          "id": "pla_ea444fd448ce03",
+          "text": "very poor service don't go this app service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_3429627fe12190",
+          "text": "very worst Service don't book the services in this app",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_0240cf5b7bc4db",
+          "text": "worst app.. there is no proper customer support",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ef80e50463f09b",
+          "text": "App is very worst I am unable to rate the service it's not updating at all",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ff10a7eb3742bc",
+          "text": "worst app there is no customer support and customer number plz don't use this app",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_1cc4360815aa46",
+          "text": "unprofessional service no customer support. very disappointing app",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "App Interface Malfunctions and Technical Glitches",
+      "summary": "Customers experience app crashes, UI bugs, and broken rating updates alongside unreachable support channels.",
+      "maps_to": "T15_app_booking_friction",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 10,
+      "size": 1253,
+      "w_size": 1092.5871798376652,
+      "top_terms": [
+        "high",
+        "price",
+        "charges",
+        "prices",
+        "expensive",
+        "bit",
+        "little",
+        "costly"
+      ],
+      "theme_mix": {
+        "T08_price_value": 0.828,
+        "T13_bill_shock_upsell": 0.059,
+        "uncertain": 0.036
+      },
+      "repeat_mix": {
+        "unclear": 0.556,
+        "did_not_return": 0.2,
+        "will_not_return": 0.153,
+        "will_return": 0.046
+      },
+      "source_mix": {
+        "playstore": 0.982,
+        "appstore": 0.017,
+        "youtube": 0.001
+      },
+      "examples": [
+        {
+          "id": "pla_8ec970bf244cca",
+          "text": "service is good but prices are too high",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_5155504b577857",
+          "text": "services are so good. but cost is little high",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ca0f6d4f5af196",
+          "text": "service is good but price is bit high",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_7f53ade8cd28b7",
+          "text": "little bit price too high but service is good",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_ee137428745994",
+          "text": "services are good but prices is high",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_58b00d0aeec5f3",
+          "text": "Service cost is high and not that much worth",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "High service pricing despite good quality",
+      "summary": "Customers state that service quality is good but consider the overall service charges too high.",
+      "maps_to": "T08_price_value",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 0,
+      "size": 1222,
+      "w_size": 550.0246136368738,
+      "top_terms": [
+        "hai",
+        "koi",
+        "bhi",
+        "nahi",
+        "nhi",
+        "kar",
+        "aur",
+        "nahin"
+      ],
+      "theme_mix": {
+        "T14_after_service_support": 0.208,
+        "T12_cancel_noshow": 0.16,
+        "T09_inconsistent_quality": 0.106
+      },
+      "repeat_mix": {
+        "did_not_return": 0.453,
+        "will_not_return": 0.331,
+        "unclear": 0.103,
+        "returned": 0.048
+      },
+      "source_mix": {
+        "playstore": 0.818,
+        "youtube": 0.164,
+        "appstore": 0.018
+      },
+      "examples": [
+        {
+          "id": "pla_26a91d555a7819",
+          "text": "bahut hi ghatiya aur bahut hi bekar company hai service to bilkul acchi nahin Hai iski wali🤧👎👎👎👎👎👎👎👎👎",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_de854044cacd13",
+          "text": "ye chhor company . 3-4 baar paise kaat liya . kabhi aati hai bol deti Mai 5min me aa rahi hu. kabhi paise katne ke baad bhi koi nahi aata. koi help karne wala is app me nahi hai. properly farji company hai .mai customer court jaa raha hu iske khilaf",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_7ff7732a99d2eb",
+          "text": "bahut hi bekar service hai , koi bhi customer care number nahi , sabhi logon se request hai ki is app se dur raho , sab ke sab fraud hain , agar koi person inka customer care no. nikal ke de to naam badal doon",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_05c5711777bb25",
+          "text": "ye app apne professional ko alag booking time batati hai or customer ka alag booking time dikhati hai....mere case mein 1 hour ka booking hai or professional ko 45mins ka hi booking dikha rahi thi....aise me to professional to customer se hi jhagda karega na....or app mein problem solve karne k liye",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c7325915fec830",
+          "text": "itna ghatiya app hai ek single number nhi hai customer care se baat kare khud k price dal diye hai arey bhai phle koi baat karne wala banda to ho....issey acha to local bande dhundh. lo",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_1a74252cc33a29",
+          "text": "bilkul bakwas, payment karne ke baad booking cancel kar di jabki koi aaya hi nhi. 2 baar maine try kiya dono baar same hua. na payment wapis kar rhe na booking de rhe. customer care bilkul bakwas hain",
+          "url": "https://play.google.com/store/apps/details?id=com.company.pronto"
+        }
+      ],
+      "name": "Service fulfillment and support failures",
+      "summary": "Customers report severe frustration with no-shows, lack of customer support channels, and inability to resolve service issues.",
+      "maps_to": "T12_cancel_noshow",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 34,
+      "size": 1222,
+      "w_size": 1461.0978741800143,
+      "top_terms": [
+        "need",
+        "help",
+        "work",
+        "home",
+        "house",
+        "customer",
+        "cleaning",
+        "option"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.32,
+        "uncertain": 0.113,
+        "T14_after_service_support": 0.077
+      },
+      "repeat_mix": {
+        "unclear": 0.502,
+        "will_return": 0.155,
+        "returned": 0.131,
+        "did_not_return": 0.084
+      },
+      "source_mix": {
+        "playstore": 0.962,
+        "appstore": 0.021,
+        "youtube": 0.016
+      },
+      "examples": [
+        {
+          "id": "pla_bd035f4d3258f6",
+          "text": "make your customer support services better. rest all are fine",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_a8acd065d7b249",
+          "text": "Great service by househelp..requirement of today's time",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_00b2bea6f00549",
+          "text": "need more instant options as most of the time its sold out for an instant help",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_88e885862cd5ca",
+          "text": "excellent service... smart work.. but we are requesting Landry service",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_421b770d535214",
+          "text": "Please provide services nearby Sangareddy....it will be very useful",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_9c3e36631e42cc",
+          "text": "need more service to add like.. floor cleaning and furniture cleaning",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Requests for new categories, locations, and instant booking",
+      "summary": "Customers ask for new service offerings, wider location coverage, instant booking options, and better app guidance.",
+      "maps_to": "NEW",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 38,
+      "size": 1201,
+      "w_size": 1869.3470807665988,
+      "top_terms": [
+        "professional",
+        "excellent",
+        "staff",
+        "work",
+        "trained",
+        "professionals",
+        "polite",
+        "technicians"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.962,
+        "T09_inconsistent_quality": 0.012,
+        "T08_price_value": 0.011
+      },
+      "repeat_mix": {
+        "unclear": 0.386,
+        "will_return": 0.344,
+        "returned": 0.153,
+        "first_time": 0.071
+      },
+      "source_mix": {
+        "playstore": 0.985,
+        "appstore": 0.015
+      },
+      "examples": [
+        {
+          "id": "pla_5e0cb206a10520",
+          "text": "very professional and providing good service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c871e987cd3b09",
+          "text": "professional team and very good service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_eed684045a63cf",
+          "text": "very professional service. experts are well trained",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_4f94a709e5a563",
+          "text": "excellent service and well trained professionals",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_ec68d27d215e1d",
+          "text": "excellent service and very professional work",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_4334909a6e1788",
+          "text": "excellent service very professional and courteous",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Praising professional conduct and work quality",
+      "summary": "Customers compliment the punctuality, polite behavior, and trained expertise of assigned service professionals.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 19,
+      "size": 1194,
+      "w_size": 1876.0824660183598,
+      "top_terms": [
+        "work",
+        "excellent",
+        "job",
+        "professional",
+        "polite",
+        "satisfied",
+        "neat",
+        "clean"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.961,
+        "T17_planned_habit": 0.013,
+        "T08_price_value": 0.009
+      },
+      "repeat_mix": {
+        "unclear": 0.402,
+        "will_return": 0.355,
+        "returned": 0.146,
+        "first_time": 0.077
+      },
+      "source_mix": {
+        "playstore": 0.971,
+        "appstore": 0.029
+      },
+      "examples": [
+        {
+          "id": "pla_7077e160291115",
+          "text": "work done well & satisfactorily",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_3523897413d5cc",
+          "text": "excellent work. timely completion. good behaviour",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_0608d1cb3a6795",
+          "text": "excellent work and very good behavior",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_eed6a050d0d99d",
+          "text": "excellent work done and good human being",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_0cab452c6f1829",
+          "text": "very good work and good behaviour",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_bfa325257bf76b",
+          "text": "Excellent Behaviour and Good Worker Very Nicely Work Done ✅",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Satisfaction with neat execution and polite behavior",
+      "summary": "Customers leave positive feedback for service providers who complete home maintenance jobs neatly, efficiently, and politely.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 7,
+      "size": 1190,
+      "w_size": 1684.9155598111247,
+      "top_terms": [
+        "work",
+        "polite",
+        "job",
+        "professional",
+        "excellent",
+        "girl",
+        "clean",
+        "lady"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.975,
+        "T10_same_pro_unavailable": 0.014,
+        "T09_inconsistent_quality": 0.008
+      },
+      "repeat_mix": {
+        "unclear": 0.366,
+        "will_return": 0.264,
+        "uncertain": 0.229,
+        "returned": 0.083
+      },
+      "source_mix": {
+        "playstore": 0.944,
+        "appstore": 0.056
+      },
+      "examples": [
+        {
+          "id": "pla_58868bfeba3ebe",
+          "text": "she's good at her work.polite and clean work",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_3be924d16c7374",
+          "text": "very good behaviour and calmly with politeness doing her work",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_f91c72a57162a1",
+          "text": "she is so nice n polite. and she did very nicely h er job...really excellent service",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_e4f0f4153e3150",
+          "text": "the services were exceptionally good.her behaviour is very nice.she is very polite and knows her job",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_4de1aaf5080ed6",
+          "text": "the work done by her was very clean n perfect....She is very polite",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_010e3e067f39b1",
+          "text": "she is very polite in nature and good in her work..highly recommended",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        }
+      ],
+      "name": "Praising Service Professionals for Politeness and Cleanliness",
+      "summary": "Customers commend individual service professionals for their polite behavior, cleanliness, and competent work execution.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 16,
+      "size": 1170,
+      "w_size": 1134.3787637437,
+      "top_terms": [
+        "best",
+        "work",
+        "help",
+        "charges",
+        "cleaning",
+        "professional",
+        "customer",
+        "option"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.281,
+        "T08_price_value": 0.14,
+        "uncertain": 0.093
+      },
+      "repeat_mix": {
+        "unclear": 0.534,
+        "did_not_return": 0.138,
+        "will_not_return": 0.092,
+        "will_return": 0.089
+      },
+      "source_mix": {
+        "playstore": 0.994,
+        "youtube": 0.004,
+        "appstore": 0.002
+      },
+      "examples": [
+        {
+          "id": "pla_5d7c3131563aae",
+          "text": "perfect service but not regular in time slot",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_7c2ab0e099966b",
+          "text": "only service but if new working if start better for customer",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_7f2c22787472f5",
+          "text": "affordable, on time professional service",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_decc4c3bfb2f87",
+          "text": "finish service in 1 hr 12 mins instead 1 hr 30 mins",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_d0100739cc1d9b",
+          "text": "best services in best price",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_2e0f644a2e5f6a",
+          "text": "services are prompt n good, reasonable cost",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Satisfaction with affordable pricing and service value",
+      "summary": "Customers value prompt home services that offer good quality at reasonable and budget-friendly prices.",
+      "maps_to": "T08_price_value",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 17,
+      "size": 1165,
+      "w_size": 327.5589011097529,
+      "top_terms": [
+        "booking",
+        "cancelled",
+        "cancel",
+        "last",
+        "booked",
+        "without",
+        "cancellation",
+        "worst"
+      ],
+      "theme_mix": {
+        "T12_cancel_noshow": 0.738,
+        "T15_app_booking_friction": 0.078,
+        "T14_after_service_support": 0.063
+      },
+      "repeat_mix": {
+        "did_not_return": 0.518,
+        "will_not_return": 0.384,
+        "unclear": 0.074,
+        "uncertain": 0.01
+      },
+      "source_mix": {
+        "playstore": 0.976,
+        "appstore": 0.023,
+        "youtube": 0.001
+      },
+      "examples": [
+        {
+          "id": "pla_9a7689cc36c4ca",
+          "text": "very poor service my booking was cancelled last moment",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_3251bb7cf81fe9",
+          "text": "very poor service.they are cancelling booking itself without informing",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_91331210a9a8e6",
+          "text": "horrible service .... bookings are cancelled last minute and no proper resolution",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_b598d5edf7bbfe",
+          "text": "Pathetic service. Cancelling booking at the last moment. Dont go for it",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_61695c821e25df",
+          "text": "very poor service, they cancel the booking last minute, worst experience ever",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_805f45f849e3e6",
+          "text": "don't book....one time they cancelled my booking with out information and this time service delayed",
+          "url": "https://play.google.com/store/apps/details?id=com.company.pronto"
+        }
+      ],
+      "name": "Last-minute booking cancellations without notice",
+      "summary": "Customers report frustration over appointments being cancelled at the last minute without prior notice or immediate replacement.",
+      "maps_to": "T12_cancel_noshow",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 37,
+      "size": 1019,
+      "w_size": 1482.0839334166012,
+      "top_terms": [
+        "experience",
+        "first",
+        "happy",
+        "great",
+        "satisfied",
+        "used",
+        "best",
+        "amazing"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.851,
+        "T17_planned_habit": 0.08,
+        "uncertain": 0.016
+      },
+      "repeat_mix": {
+        "unclear": 0.232,
+        "first_time": 0.207,
+        "returned": 0.198,
+        "will_return": 0.181
+      },
+      "source_mix": {
+        "playstore": 0.978,
+        "appstore": 0.02,
+        "youtube": 0.002
+      },
+      "examples": [
+        {
+          "id": "pla_09ee43774bb5c2",
+          "text": "good service providers.. i tried first time.. experience is really good.. clean and neat work",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_cd322723fea558",
+          "text": "perfect.this is the first time I get a professional service.highly satisfied",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_9d40136e06bfb6",
+          "text": "Tried service for first time and seriously found it very helpful",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_a45c314357c7ff",
+          "text": "first time use service but very good experience,",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_b2ffe2fa8fdd1e",
+          "text": "My experience is very good I liked the service was excellent 👌👏♥️♥️",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_81196c8ec42296",
+          "text": "First time user. And very happy with my experience this time",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        }
+      ],
+      "name": "Positive first-time service booking experience",
+      "summary": "First-time platform users express high satisfaction and delight with their initial service experience.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 21,
+      "size": 1017,
+      "w_size": 1544.8394541047269,
+      "top_terms": [
+        "cleaning",
+        "clean",
+        "bathroom",
+        "work",
+        "excellent",
+        "professional",
+        "job",
+        "cleaned"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.874,
+        "T17_planned_habit": 0.039,
+        "T09_inconsistent_quality": 0.025
+      },
+      "repeat_mix": {
+        "unclear": 0.373,
+        "will_return": 0.27,
+        "returned": 0.15,
+        "uncertain": 0.118
+      },
+      "source_mix": {
+        "playstore": 0.953,
+        "appstore": 0.037,
+        "youtube": 0.01
+      },
+      "examples": [
+        {
+          "id": "pla_f2c2a8cdc5f2ea",
+          "text": "good service, very good cleaning work",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_557ede9a5c0981",
+          "text": "very good cleaning and service thank you",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_4cd4b2345a6634",
+          "text": "very good cleaning. service fully satisfied",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_a2a08b918b55ec",
+          "text": "Very good service of cleaning",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_123748e3979c5a",
+          "text": "really super cleaning. very appreciated services",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_3c17a711111908",
+          "text": "very professional persons and good work in cleaning",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        }
+      ],
+      "name": "High quality execution of home cleaning services",
+      "summary": "Customers report thoroughly cleaned spaces and courteous behavior from cleaning professionals.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 35,
+      "size": 1009,
+      "w_size": 1344.459608913115,
+      "top_terms": [
+        "cleaning",
+        "weekend",
+        "morning",
+        "domestic",
+        "daily",
+        "slot",
+        "help",
+        "snabbit"
+      ],
+      "theme_mix": {
+        "T17_planned_habit": 0.551,
+        "T18_trust_delight": 0.321,
+        "uncertain": 0.121
+      },
+      "repeat_mix": {
+        "returned": 0.575,
+        "uncertain": 0.205,
+        "will_return": 0.15,
+        "first_time": 0.065
+      },
+      "source_mix": {
+        "playstore": 0.999,
+        "youtube": 0.001
+      },
+      "examples": [
+        {
+          "id": "pla_974c0a4542a72a",
+          "text": "Snabbit is a very useful app for finding reliable domestic help. I booked a one-time service for weekend cleaning and the experience was smooth. Their morning slot option is very convenient, and the daily cleaning service is also excellent. Highly recommended!",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_3e1a02bba9293b",
+          "text": "I've had a great experience using Snabbit for daily cleaning and domestic help services. The morning slot option is very convenient and helps me manage my schedule better. I also tried their one-time service, and the quality was excellent. The app is easy to use, booking is quick, and the staff is p",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_7aac299c857265",
+          "text": "I used the Snabbit App and had a great experience. It's perfect for weekend cleaning and booking a morning slot is very easy. Good for daily cleaning and even one-time service. The staff works like reliable domestic help. Highly recommended!",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_8fada3ba73371d",
+          "text": "Snabbit is a very useful app for daily cleaning and weekend cleaning needs. I booked a morning slot for a one-time service, and the domestic help was professional and punctual. The app is easy to use, and the service quality was really good. Highly recommended for hassle-free home cleaning services",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_8b255a104b5b08",
+          "text": "Very good experience with Snabbit. The daily cleaning service is neat and affordable, especially the morning slot option. I booked a one-time service for weekend cleaning and the staff did an amazing job. Great app for domestic help",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_a6d94444fb68a0",
+          "text": "Snabbit is a very useful app for daily cleaning and weekend cleaning. The morning slot option is convenient and the staff provides good domestic help. I also tried their one-time service and had a smooth experience. Easy to use and highly recommended",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        }
+      ],
+      "name": "Booking daily or weekend domestic cleaning slots",
+      "summary": "Customers regularly book recurring or scheduled morning slots for domestic and weekend home cleaning services.",
+      "maps_to": "T17_planned_habit",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 31,
+      "size": 1000,
+      "w_size": 341.0168762177336,
+      "top_terms": [
+        "customer",
+        "care",
+        "support",
+        "available",
+        "never",
+        "quality",
+        "poor",
+        "number"
+      ],
+      "theme_mix": {
+        "T14_after_service_support": 0.463,
+        "T11_slot_or_urgency": 0.142,
+        "uncertain": 0.102
+      },
+      "repeat_mix": {
+        "did_not_return": 0.459,
+        "unclear": 0.286,
+        "will_not_return": 0.209,
+        "uncertain": 0.043
+      },
+      "source_mix": {
+        "playstore": 0.987,
+        "appstore": 0.012,
+        "youtube": 0.001
+      },
+      "examples": [
+        {
+          "id": "pla_78a59692828d88",
+          "text": "Poor service no customer care is available",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_7a48cf8b6d12ea",
+          "text": "No proper customer care . service is not satisfactory too",
+          "url": "https://play.google.com/store/apps/details?id=com.grownext.homeneedprouserapp"
+        },
+        {
+          "id": "pla_22853812c6a00a",
+          "text": "no customer support and very poor service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_d90080f0dda25f",
+          "text": "bad service, no customer support",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_0656a1a39c9e90",
+          "text": "No customer support..worst service provider",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_5e277219069381",
+          "text": "No way to contact customer service",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Lack of accessible customer support contact options",
+      "summary": "Customers report severe friction when trying to reach customer support or get help for poor service quality.",
+      "maps_to": "T14_after_service_support",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 20,
+      "size": 956,
+      "w_size": 441.29689750554047,
+      "top_terms": [
+        "water",
+        "purifier",
+        "native",
+        "tds",
+        "filter",
+        "customer",
+        "buy",
+        "warranty"
+      ],
+      "theme_mix": {
+        "T23_product_not_service": 0.437,
+        "T14_after_service_support": 0.288,
+        "T12_cancel_noshow": 0.054
+      },
+      "repeat_mix": {
+        "did_not_return": 0.455,
+        "will_not_return": 0.335,
+        "unclear": 0.1,
+        "returned": 0.037
+      },
+      "source_mix": {
+        "playstore": 0.657,
+        "youtube": 0.321,
+        "appstore": 0.022
+      },
+      "examples": [
+        {
+          "id": "app_16e5bfde6b1180",
+          "text": "Don’t buy Native M3 Pro. Very disappointing experience with Urban Company. I purchased the Native M3 Pro, one of Urban Company’s premium and expensive water purifiers. The product was delivered on Monday and installed on Wednesday, but the machine did not even start after installation. The installat",
+          "url": "https://apps.apple.com/in/app/id1032480595"
+        },
+        {
+          "id": "pla_96ae8cef424289",
+          "text": "Disappointed with Native m1 Water Purifier. The purifier isn't working properly, and the worst part is the customer service. Despite multiple attempts to get help, my complaints have been ignored. There's no accountability, no urgency, and no proper resolution. I cannot recommend this brand based on",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_5a744bb753f4bb",
+          "text": "Hi, Guys don't buy their Native RO water purifier they are very big cheaters. As per their promise 2 years no service required however within 6 months I got a problem with my Native M2 device hence I lodged a complaint with UC and it's been more than 15 days, my issue still not resolved and they are",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_d715c66b383b93",
+          "text": "I bought a Urban Native Water Purifier M2 on the 30.03. 2025, and it’s still under warranty, but it has stopped working completely. I raised multiple complaints through the app, but no one responds or resolves the issue. Their customer support is useless — they just keep making false promises with n",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_b0e737ec665936",
+          "text": "One of the worst service providers. I purchased a Water purifier Native M1 but no one came for installation. It's been almost one month but no response. I highly recommend that do not buy any product from an urban company. it seems like a fraud company",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_378f3c00cb23f9",
+          "text": "Worst service ever. Native M2 water purifier was delivered on 13th Aug 2025 and it's now 5 days and the purifier hasn't been installed by the technician. On top of that, Urban Company is cancelling my rescheduled installations without my consent. Their chat bot is of no use as it can't even connect ",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "Native water purifier hardware defects and installation delays",
+      "summary": "Customers report defective Native water purifiers, unfulfilled installation appointments, and inadequate warranty support.",
+      "maps_to": "T23_product_not_service",
+      "controllable": "partial",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 5,
+      "size": 734,
+      "w_size": 501.13279007430515,
+      "top_terms": [
+        "hai",
+        "bahut",
+        "nahi",
+        "nhi",
+        "bhot",
+        "nahin",
+        "bhi",
+        "koi"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.27,
+        "T08_price_value": 0.125,
+        "T14_after_service_support": 0.093
+      },
+      "repeat_mix": {
+        "did_not_return": 0.324,
+        "unclear": 0.305,
+        "will_not_return": 0.207,
+        "will_return": 0.054
+      },
+      "source_mix": {
+        "playstore": 0.928,
+        "youtube": 0.063,
+        "appstore": 0.01
+      },
+      "examples": [
+        {
+          "id": "pla_5187178d91a4ed",
+          "text": "bahut hi ghatiya service Hai tum logo ka",
+          "url": "https://play.google.com/store/apps/details?id=com.justdial.search"
+        },
+        {
+          "id": "pla_9c10be11120b42",
+          "text": "Mujhe Manisha ki service bhot pasand hai Manisha wexing bhot achi karti h",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_f9ff7560eaacf9",
+          "text": "aruna jha ki service bdeaa thi aur app bhi bdea hai",
+          "url": "https://play.google.com/store/apps/details?id=yesmadamservices.app.com.yesmadamservices"
+        },
+        {
+          "id": "pla_86e363b165c9d4",
+          "text": "sab se bekar company hai Price bhi bahut jada hai",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_c07a5f47e4f96a",
+          "text": "Bakwasss company hai ye kuch kam nahi karty hai choran",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        },
+        {
+          "id": "pla_1ff84ddfa8b2fb",
+          "text": "Bahut badiya service hai sabhi ki",
+          "url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap"
+        }
+      ],
+      "name": "General Hinglish Ratings of Service and Pricing",
+      "summary": "Customers leave broad positive or negative reviews in Hindi and Hinglish covering general service quality, app utility, or high prices.",
+      "maps_to": "T99_other",
+      "controllable": "no",
+      "labelled_by": "llm"
+    },
+    {
+      "cluster": 14,
+      "size": 723,
+      "w_size": 1047.9779615574091,
+      "top_terms": [
+        "snabbit",
+        "cleaning",
+        "help",
+        "work",
+        "house",
+        "booking",
+        "quick",
+        "arrived"
+      ],
+      "theme_mix": {
+        "T18_trust_delight": 0.804,
+        "T17_planned_habit": 0.137,
+        "T08_price_value": 0.014
+      },
+      "repeat_mix": {
+        "returned": 0.513,
+        "will_return": 0.344,
+        "first_time": 0.113,
+        "unclear": 0.022
+      },
+      "source_mix": {
+        "playstore": 0.88,
+        "appstore": 0.12
+      },
+      "examples": [
+        {
+          "id": "pla_d82023de433a33",
+          "text": "I had a good experience with Snabbit. The booking process was simple and convenient, and the service professional arrived on time. The staff was polite, professional, and completed the work efficiently. The app is easy to use and makes booking household services quick and hassle-free. Overall, I am ",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_4026e41201bc9a",
+          "text": "Really impressed with the Snabbit app! The service was quick, professional, and super convenient. The staff was polite and the whole booking process was smooth and easy to use. It saved me a lot of time and made household work stress-free. Highly recommended for anyone looking for reliable home serv",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_43e5cd2f09ed3c",
+          "text": "\"I had a really great experience using the Snabbit app. The booking process is extremely quick and simple. The helper arrived right on time, was very professional, and did a thorough job with the cleaning. It’s a huge relief to find such reliable domestic help instantly. Highly recommend!\"",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "pla_41eb966f1ef062",
+          "text": "I am very happy with Snabbit’s service! The service is quick, convenient, and reliable. The staff is polite, professional, and does the work properly. Snabbit makes daily household chores much easier and saves a lot of time. Overall, I had a great experience with Snabbit. Keep up the good work! ❤️⭐⭐",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        },
+        {
+          "id": "app_7b29d057973531",
+          "text": "Good app. I booked Snabbit when the house had become messy after a few busy days. Normally, arranging cleaning feels tiring, but this time it felt easy. The booking was quick and the service started on time. The maid followed instructions properly and completed all tasks in one go. I didn’t feel the",
+          "url": "https://apps.apple.com/in/app/id6575381655"
+        },
+        {
+          "id": "pla_5c5b0da2651ba8",
+          "text": "I recently started using Snabbit, and honestly, it’s been a really smooth experience so far 😊 The app is simple to use, and everything is well-organized, which makes navigation super easy. I like how fast it works without any glitches or delays. Their weekend cleaning service is perfect for deep cle",
+          "url": "https://play.google.com/store/apps/details?id=com.snabbit.customer"
+        }
+      ],
+      "name": "Fast booking and punctual home cleaning",
+      "summary": "Customers highlight quick app booking and punctual, efficient service professionals for home cleaning.",
+      "maps_to": "T18_trust_delight",
+      "controllable": "yes",
+      "labelled_by": "llm"
+    }
+  ],
+  "unmet": [
+    {
+      "group": 6,
+      "n": 6538,
+      "share_of_coded": 0.146,
+      "ht_estimate": 6538.0,
+      "top_terms": [
+        "availability",
+        "reliable",
+        "quality",
+        "delivery",
+        "area",
+        "fulfillment"
+      ],
+      "top_categories": {
+        "unknown": 2702,
+        "home_help_maid": 1435,
+        "salon_women": 692
+      },
+      "examples": [
+        "Service availability",
+        "Service availability in my area",
+        "Reliable service fulfillment",
+        "Quality service",
+        "Reliable service scheduling",
+        "Reliable service delivery",
+        "Consistent service quality",
+        "Reliable service attendance"
+      ],
+      "ids": [
+        "app_283f627b24baff",
+        "app_71247afa26d80b",
+        "app_685ea1c4702e96",
+        "app_aa9fb44f014209",
+        "app_b845e56caaeaff",
+        "app_80bfaa2c759bbd",
+        "app_44568aa4afd360",
+        "app_3038f1f720e67b"
+      ],
+      "name": "Service availability"
+    },
+    {
+      "group": 13,
+      "n": 4634,
+      "share_of_coded": 0.103,
+      "ht_estimate": 4634.0,
+      "top_terms": [
+        "repair",
+        "professionals",
+        "effective",
+        "fair",
+        "quality",
+        "cancellation"
+      ],
+      "top_categories": {
+        "unknown": 1809,
+        "ac_appliance": 867,
+        "home_help_maid": 614
+      },
+      "examples": [
+        "Punctuality",
+        "Fair cancellation policy",
+        "Skilled professionals",
+        "Timely refund processing",
+        "Flexible payment options",
+        "Affordable home services",
+        "Effective pest control",
+        "Trustworthy professionals"
+      ],
+      "ids": [
+        "app_d45be8a166dbe9",
+        "app_29e523c72fb805",
+        "app_9f73cc38d91893",
+        "app_c8f6907bb14ed6",
+        "app_21413edbd7fc27",
+        "app_a0c5c013b17445",
+        "app_5d8e9c95d30dc3",
+        "app_b9ce0c4208c7b0"
+      ],
+      "name": "Punctuality"
+    },
+    {
+      "group": 10,
+      "n": 3987,
+      "share_of_coded": 0.089,
+      "ht_estimate": 3987.0,
+      "top_terms": [
+        "customer",
+        "support",
+        "human",
+        "accessible",
+        "responsive",
+        "reliable"
+      ],
+      "top_categories": {
+        "unknown": 2425,
+        "home_help_maid": 556,
+        "cleaning": 327
+      },
+      "examples": [
+        "Accessible customer support",
+        "Responsive customer support",
+        "Human customer support",
+        "Human customer support access",
+        "Effective customer support",
+        "accessible customer support",
+        "Access to human customer support",
+        "Reliable customer support"
+      ],
+      "ids": [
+        "app_69dc7d5b584944",
+        "app_916b5bf1724dc5",
+        "app_a85cd2ce5a5f67",
+        "app_5356158543f209",
+        "app_733cb4840fc31e",
+        "app_555bc75eaa293b",
+        "app_e434c31ef330f6",
+        "app_19716c9a165b41"
+      ],
+      "name": "Accessible customer support"
+    },
+    {
+      "group": 17,
+      "n": 3105,
+      "share_of_coded": 0.069,
+      "ht_estimate": 3105.0,
+      "top_terms": [
+        "pricing",
+        "transparent",
+        "fair",
+        "affordable",
+        "without",
+        "hidden"
+      ],
+      "top_categories": {
+        "unknown": 1506,
+        "ac_appliance": 546,
+        "cleaning": 251
+      },
+      "examples": [
+        "Transparent pricing",
+        "Affordable pricing",
+        "Competitive pricing",
+        "Transparent and fair pricing",
+        "Fair pricing",
+        "Transparent billing",
+        "Transparent and predictable pricing",
+        "Fair and transparent pricing"
+      ],
+      "ids": [
+        "app_a48bf902f820c2",
+        "app_47d56742e991fc",
+        "app_a4a4b7e7003b17",
+        "app_9048143b65108e",
+        "app_e43a5b4a54e361",
+        "app_bc7adefefc72c6",
+        "app_fe2dfea20027a3",
+        "app_4d42af1fb7e498"
+      ],
+      "name": "Transparent pricing"
+    },
+    {
+      "group": 15,
+      "n": 2989,
+      "share_of_coded": 0.067,
+      "ht_estimate": 2989.0,
+      "top_terms": [
+        "professionals",
+        "fair",
+        "transparent",
+        "repair",
+        "skilled",
+        "honest"
+      ],
+      "top_categories": {
+        "unknown": 821,
+        "ac_appliance": 739,
+        "home_help_maid": 414
+      },
+      "examples": [
+        "Skilled and trained professionals",
+        "Punctuality and reliability",
+        "Punctuality and communication",
+        "Damage compensation and accountability",
+        "Fair cancellation and refund policy",
+        "Transparent and honest billing",
+        "Skilled and experienced technicians",
+        "Transparent and accurate billing"
+      ],
+      "ids": [
+        "app_e6598e084bff52",
+        "app_e62363027dedee",
+        "app_8fc6051a10c6b9",
+        "app_190cb74531f2aa",
+        "app_cc66d2b6f7a7e8",
+        "app_6e9618c4403a77",
+        "app_1c8c44a166dbf5",
+        "app_114ccb4a2ceea2"
+      ],
+      "name": "Skilled and trained professionals"
+    },
+    {
+      "group": 1,
+      "n": 2956,
+      "share_of_coded": 0.066,
+      "ht_estimate": 2956.0,
+      "top_terms": [
+        "pricing",
+        "reliable",
+        "money",
+        "value",
+        "support",
+        "fair"
+      ],
+      "top_categories": {
+        "unknown": 920,
+        "ac_appliance": 535,
+        "home_help_maid": 440
+      },
+      "examples": [
+        "Value for money",
+        "Affordable pricing for home services",
+        "Fair pricing for spare parts",
+        "Accountability for property damage",
+        "Accountability for service-related damages",
+        "Affordable pricing for minor repairs",
+        "Better value for money",
+        "Value for money services"
+      ],
+      "ids": [
+        "app_b8ad5ae0cba73a",
+        "app_c64668ad3afaa7",
+        "app_ee7bff756d8fda",
+        "app_1d57e937a956d7",
+        "app_1d0f1569acfb8e",
+        "app_1760c59a054888",
+        "app_bc1979c7dc8772",
+        "app_6cdd098bb9ae80"
+      ],
+      "name": "Value for money"
+    },
+    {
+      "group": 16,
+      "n": 2714,
+      "share_of_coded": 0.06,
+      "ht_estimate": 2714.0,
+      "top_terms": [
+        "reliable",
+        "delivery",
+        "safety",
+        "punctual",
+        "quality",
+        "refund"
+      ],
+      "top_categories": {
+        "unknown": 761,
+        "home_help_maid": 528,
+        "cleaning": 464
+      },
+      "examples": [
+        "Reliable and punctual service",
+        "Reliable service and refund process",
+        "Reliable scheduling and service delivery",
+        "Safety and trust in service professionals",
+        "Reliable service delivery and refund processing",
+        "Reliable service delivery and communication",
+        "Trustworthy and safe service professionals",
+        "Safety and security"
+      ],
+      "ids": [
+        "app_9ad7052dde259f",
+        "app_3e38c7a170fc19",
+        "app_965817d4410654",
+        "app_7a1416fe640bc6",
+        "app_2943d4ec9da631",
+        "app_767a4c7e2304ee",
+        "app_dc50b2b2cc53b4",
+        "app_48696511c969cd"
+      ],
+      "name": "Reliable and punctual service"
+    },
+    {
+      "group": 9,
+      "n": 2712,
+      "share_of_coded": 0.06,
+      "ht_estimate": 2712.0,
+      "top_terms": [
+        "professional",
+        "behavior",
+        "thorough",
+        "cleaning",
+        "staff",
+        "delivery"
+      ],
+      "top_categories": {
+        "unknown": 801,
+        "cleaning": 530,
+        "salon_women": 502
+      },
+      "examples": [
+        "Professional service delivery",
+        "Professional behavior",
+        "Professional service quality",
+        "Consistent professional quality",
+        "Professional service",
+        "Professional and polite service staff",
+        "Professional behavior from service staff",
+        "Consistent professional assignment"
+      ],
+      "ids": [
+        "app_1e6db470aa15d1",
+        "app_b80bc8b1bd651c",
+        "app_573021d88f99b5",
+        "app_bc6f202c74f414",
+        "app_81dc2046869e17",
+        "app_de03a4666043c1",
+        "app_473ac11cb5996e",
+        "app_b1d8f7a05252a9"
+      ],
+      "name": "Professional service delivery"
+    },
+    {
+      "group": 14,
+      "n": 2626,
+      "share_of_coded": 0.059,
+      "ht_estimate": 2626.0,
+      "top_terms": [
+        "reliable",
+        "scheduling",
+        "professional",
+        "help",
+        "attendance",
+        "communication"
+      ],
+      "top_categories": {
+        "unknown": 789,
+        "home_help_maid": 598,
+        "cleaning": 353
+      },
+      "examples": [
+        "Reliable scheduling",
+        "Reliable professional attendance",
+        "Reliable scheduling and communication",
+        "Reliable slot availability",
+        "reliable scheduling",
+        "Reliable domestic help",
+        "Reliable professional assignment",
+        "Reliable professional arrival"
+      ],
+      "ids": [
+        "app_6f0fbceee0e59f",
+        "app_3e96c082567f59",
+        "app_1cd1add3ed8522",
+        "app_451b2bb6f4f1d8",
+        "app_c6a1a5b017d59f",
+        "app_aa8c3d40182aa5",
+        "app_119e6886e34f24",
+        "app_3ed0bfe68b7f9e"
+      ],
+      "name": "Reliable scheduling"
+    },
+    {
+      "group": 5,
+      "n": 2224,
+      "share_of_coded": 0.05,
+      "ht_estimate": 2224.0,
+      "top_terms": [
+        "support",
+        "reliable",
+        "responsive",
+        "warranty",
+        "human",
+        "accessible"
+      ],
+      "top_categories": {
+        "unknown": 846,
+        "ac_appliance": 471,
+        "home_help_maid": 316
+      },
+      "examples": [
+        "Reliable scheduling and support",
+        "Reliable service and support",
+        "Reliable service delivery and support",
+        "Reliable service and human support",
+        "Effective repair and warranty support",
+        "Post-service warranty support",
+        "Reliable booking and support",
+        "Reliable scheduling and human support"
+      ],
+      "ids": [
+        "app_6683aac35414b7",
+        "app_cbaf629e2c3066",
+        "app_825aa442ad3b93",
+        "app_868c906ae18b6f",
+        "app_b748730d25c11e",
+        "app_8983f8ee5d7171",
+        "app_a4e0baa77544f6",
+        "app_5358cda4f9af4c"
+      ],
+      "name": "Reliable scheduling and support"
+    },
+    {
+      "group": 0,
+      "n": 1520,
+      "share_of_coded": 0.034,
+      "ht_estimate": 1520.0,
+      "top_terms": [
+        "availability",
+        "resolution",
+        "professionals",
+        "timely",
+        "repair",
+        "instead"
+      ],
+      "top_categories": {
+        "unknown": 421,
+        "ac_appliance": 329,
+        "home_help_maid": 263
+      },
+      "examples": [
+        "Availability of service slots",
+        "Effective resolution of service issues",
+        "Resolution of service issues",
+        "Consistent quality of service professionals",
+        "Resolution of service complaints",
+        "Reliable availability of service professionals",
+        "Timely installation of purchased product",
+        "Availability of professionals"
+      ],
+      "ids": [
+        "app_33bac204d35326",
+        "app_7bcfc2c775db98",
+        "app_47d20f730e3683",
+        "app_6aa34b87ba1a14",
+        "app_a99e5f215189ad",
+        "app_571cd576e0e70e",
+        "app_54b2f599520f45",
+        "app_09f84616ed6a7a"
+      ],
+      "name": "Availability of service slots"
+    },
+    {
+      "group": 11,
+      "n": 1516,
+      "share_of_coded": 0.034,
+      "ht_estimate": 1516.0,
+      "top_terms": [
+        "cleaning",
+        "quality",
+        "deep",
+        "thorough",
+        "home",
+        "effective"
+      ],
+      "top_categories": {
+        "cleaning": 1182,
+        "home_help_maid": 116,
+        "salon_women": 96
+      },
+      "examples": [
+        "Effective cleaning service",
+        "Thorough cleaning service",
+        "Quality cleaning service",
+        "High quality cleaning service",
+        "High quality cleaning",
+        "Effective cleaning",
+        "Quality cleaning",
+        "Quality salon service at home"
+      ],
+      "ids": [
+        "app_9ffa9449817c50",
+        "app_c1a93c5dd8e7ab",
+        "app_702c69bc438c91",
+        "app_f86217e4af6290",
+        "app_08787664f7f8e4",
+        "app_45e0ad5d74673b",
+        "app_e27fce280f06e1",
+        "app_1e9350b9085a93"
+      ],
+      "name": "Effective cleaning service"
+    },
+    {
+      "group": 12,
+      "n": 1453,
+      "share_of_coded": 0.032,
+      "ht_estimate": 1453.0,
+      "top_terms": [
+        "without",
+        "reliable",
+        "cancellations",
+        "last",
+        "minute",
+        "booking"
+      ],
+      "top_categories": {
+        "ac_appliance": 334,
+        "unknown": 322,
+        "home_help_maid": 265
+      },
+      "examples": [
+        "Reliable scheduling without last-minute cancellations",
+        "Reliable booking confirmation without last-minute cancellations",
+        "Reliable booking fulfillment without last-minute cancellations",
+        "Reliable fulfillment without last-minute cancellations",
+        "Reliable appointment scheduling without last-minute cancellations",
+        "Reliable booking confirmation without sudden cancellations",
+        "Reliable booking fulfillment without cancellations",
+        "Reliable booking fulfillment without arbitrary cancellations"
+      ],
+      "ids": [
+        "app_283cbe5e5d438e",
+        "app_27fcadfa060c7d",
+        "app_3f2d7fcb0d290e",
+        "app_e63c7d6a87cd13",
+        "app_9aeea1cecb3df0",
+        "app_e9946e88e17181",
+        "app_7b884846060ba8",
+        "app_ec33571eb2ae43"
+      ],
+      "name": "Reliable scheduling without last-minute cancellations"
+    },
+    {
+      "group": 2,
+      "n": 1336,
+      "share_of_coded": 0.03,
+      "ht_estimate": 1336.0,
+      "top_terms": [
+        "booking",
+        "reliable",
+        "fulfillment",
+        "confirmation",
+        "process",
+        "availability"
+      ],
+      "top_categories": {
+        "unknown": 534,
+        "home_help_maid": 428,
+        "salon_women": 166
+      },
+      "examples": [
+        "Reliable booking fulfillment",
+        "Reliable booking confirmation",
+        "Functional booking interface",
+        "Booking availability",
+        "Available booking slots",
+        "Reliable booking and refund process",
+        "Booking reliability",
+        "Functional booking system"
+      ],
+      "ids": [
+        "app_8f5d6825506d9f",
+        "app_dc5748dc7d72ed",
+        "app_8afea93035ce88",
+        "app_48bc4a17b33b1e",
+        "app_ed5f13718e875e",
+        "app_7a75d718f422b6",
+        "app_37b86e2e466779",
+        "app_73755a6168c273"
+      ],
+      "name": "Reliable booking fulfillment"
+    },
+    {
+      "group": 4,
+      "n": 1306,
+      "share_of_coded": 0.029,
+      "ht_estimate": 1306.0,
+      "top_terms": [
+        "functional",
+        "performance",
+        "interface",
+        "stable",
+        "booking",
+        "smooth"
+      ],
+      "top_categories": {
+        "unknown": 742,
+        "salon_women": 198,
+        "home_help_maid": 180
+      },
+      "examples": [
+        "Functional app interface",
+        "Stable app performance",
+        "Functional app",
+        "Functional app access",
+        "Smooth app performance",
+        "App functionality",
+        "Functional app login",
+        "Fast app performance"
+      ],
+      "ids": [
+        "app_027e3c9ac95b45",
+        "app_d70c32264ef41d",
+        "app_a8338557155110",
+        "app_92ab8665ef12fe",
+        "app_52e203f8bac57c",
+        "app_b5b1a16c637718",
+        "app_2060ba2d58f0d9",
+        "app_ee7223d3053580"
+      ],
+      "name": "Functional app interface"
+    },
+    {
+      "group": 3,
+      "n": 1140,
+      "share_of_coded": 0.025,
+      "ht_estimate": 1140.0,
+      "top_terms": [
+        "accountability",
+        "money",
+        "value",
+        "support",
+        "respect",
+        "pricing"
+      ],
+      "top_categories": {
+        "ac_appliance": 284,
+        "unknown": 216,
+        "cleaning": 173
+      },
+      "examples": [
+        "Punctuality and respect for customer time",
+        "Value for money and quality service",
+        "Value for money and consistent quality",
+        "Effective repair and accountability for failed service",
+        "Accountability and compensation for damage caused during service",
+        "Value for money and thorough cleaning",
+        "Respect for customer time and schedule",
+        "Value for money and support"
+      ],
+      "ids": [
+        "app_0272a867b9206c",
+        "app_77d71841015d3f",
+        "app_c8bae909ddce63",
+        "app_fd591ea76283cc",
+        "app_794ddf6180ec2c",
+        "app_ed2cc6a398a376",
+        "app_1370fbb6e29461",
+        "app_82fc887a6c9b78"
+      ],
+      "name": "Punctuality and respect for customer time"
+    },
+    {
+      "group": 7,
+      "n": 1076,
+      "share_of_coded": 0.024,
+      "ht_estimate": 1076.0,
+      "top_terms": [
+        "reliable",
+        "accountability",
+        "availability",
+        "refund",
+        "support",
+        "quality"
+      ],
+      "top_categories": {
+        "unknown": 342,
+        "home_help_maid": 184,
+        "ac_appliance": 172
+      },
+      "examples": [
+        "Value for money service",
+        "Refund for cancelled service",
+        "Accountability for service damage",
+        "Human support for service issues",
+        "Reliable service for important events",
+        "Accountability for service quality",
+        "Reliable service for urgent needs",
+        "Accountability for damage caused during service"
+      ],
+      "ids": [
+        "app_f93060214651c6",
+        "app_2017d8d7399eba",
+        "app_06ed7abd3554f9",
+        "app_c5ef22487a878f",
+        "app_cbc85d401f9eb5",
+        "app_b94c2adab839b1",
+        "app_c0e4a0e9c458e1",
+        "app_92923e91335646"
+      ],
+      "name": "Value for money service"
+    },
+    {
+      "group": 8,
+      "n": 1056,
+      "share_of_coded": 0.024,
+      "ht_estimate": 1056.0,
+      "top_terms": [
+        "ability",
+        "access",
+        "book",
+        "professional",
+        "preferred",
+        "adherence"
+      ],
+      "top_categories": {
+        "unknown": 396,
+        "home_help_maid": 185,
+        "salon_women": 150
+      },
+      "examples": [
+        "Ability to book preferred professional",
+        "Adherence to scheduled time slots",
+        "Consistent access to a preferred professional",
+        "Affordable pricing comparable to local market rates",
+        "Affordable pricing compared to local market",
+        "Punctuality and adherence to schedule",
+        "Adherence to scheduled time",
+        "Access to specific service category"
+      ],
+      "ids": [
+        "app_9f6c78990788ec",
+        "app_2f137cc28218d3",
+        "app_f8f978b107fa7f",
+        "app_e25e6d2eaab3c5",
+        "app_3198c82739c3a3",
+        "app_7f1c4130b11547",
+        "app_88f7976c03e0a2",
+        "app_e132f0bbec1279"
+      ],
+      "name": "Ability to book preferred professional"
+    }
+  ]
+}

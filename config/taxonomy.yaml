@@ -1,0 +1,132 @@
+
+categories:
+  cleaning: ['deep clean\w*', 'full home clean\w*', 'home clean\w*', 'bathroom clean\w*', 'kitchen clean\w*', 'sofa clean\w*', 'carpet clean\w*', 'mattress clean\w*', 'cleaning service', 'move.?in clean\w*', 'move.?out clean\w*', 'safai']
+  ac_appliance: ['ac service', 'a\.?c\.? service', 'ac repair', 'ac gas', 'gas (?:refill|filling)', 'split ac', 'window ac', 'fridge', 'refrigerator', 'washing machine', 'geyser', 'microwave', 'chimney', 'ro service', 'ro repair', 'water purifier', 'appliance']
+  salon_women: ['wax\w*', 'facial', 'threading', 'manicure', 'pedicure', 'bridal', 'mehendi', 'hair spa', 'salon at home', 'beautician', 'cleanup', 'bleach', 'pedi', 'mani', 'salon']
+  salon_men: ['men''?s salon', 'haircut', 'hair cut', 'beard', 'shave', 'grooming']
+  spa_massage: ['massage', 'spa', 'therapist', 'body massage']
+  plumbing: ['plumb\w*', 'tap', 'leak\w*', 'pipe', 'drain', 'flush', 'commode', 'sink', 'nal', 'washbasin']
+  electrical: ['electrician', 'wiring', 'switch ?board', 'mcb', 'fan install\w*', 'light fitting', 'inverter', 'short circuit', 'socket']
+  carpentry: ['carpenter', 'furniture', 'door lock', 'hinge', 'wardrobe', 'bed repair', 'drill\w*', 'curtain rod']
+  pest_control: ['pest control', 'cockroach\w*', 'termite\w*', 'bed ?bugs?', 'rodent', 'rats?', 'mosquito treatment', 'pest']
+  painting: ['paint\w*', 'waterproof\w*', 'wall seepage', 'putty', 'dampness']
+  native_products: ['native ro', 'native m\d', 'native water', 'smart lock', 'native lock']
+  insta_help: ['insta ?help', '15 min\w* maid', 'maid in 15', 'quick help']
+  home_help_maid: ['maid', 'house help', 'househelp', 'kaamwali', 'bai\b', 'domestic help', 'cook', 'didi']
+
+cities:
+  Bengaluru: ['bangalore', 'bengaluru', 'blr', 'whitefield', 'koramangala', 'hsr', 'indiranagar', 'marathahalli', 'electronic city']
+  Delhi: ['delhi', 'new delhi', 'dwarka', 'rohini', 'saket']
+  Gurugram: ['gurgaon', 'gurugram', 'ggn']
+  Noida: ['noida', 'greater noida']
+  Ghaziabad: ['ghaziabad', 'indirapuram']
+  Faridabad: ['faridabad']
+  Mumbai: ['mumbai', 'bombay', 'andheri', 'bandra', 'powai', 'borivali']
+  Thane: ['thane', 'navi mumbai', 'kharghar']
+  Pune: ['pune', 'hinjewadi', 'kharadi', 'wakad', 'baner']
+  Hyderabad: ['hyderabad', 'hyd', 'secunderabad', 'gachibowli', 'kondapur']
+  Chennai: ['chennai', 'madras', 'omr']
+  Kolkata: ['kolkata', 'calcutta', 'salt lake']
+  Ahmedabad: ['ahmedabad']
+  Jaipur: ['jaipur']
+  Lucknow: ['lucknow']
+  Chandigarh: ['chandigarh', 'mohali', 'panchkula', 'zirakpur']
+  Kochi: ['kochi', 'cochin']
+  Indore: ['indore']
+  Bhopal: ['bhopal']
+  Coimbatore: ['coimbatore']
+  Nagpur: ['nagpur']
+  Surat: ['surat']
+  Vadodara: ['vadodara', 'baroda']
+  Bhubaneswar: ['bhubaneswar']
+  Dehradun: ['dehradun']
+  Visakhapatnam: ['vizag', 'visakhapatnam']
+
+household:
+  family_with_kids: ['my kids?', 'my son', 'my daughter', 'baby', 'toddler', 'children', 'bacch?e', 'newborn']
+  elderly_at_home: ['my parents', 'my mom', 'my mother', 'my dad', 'my father', 'in.?laws', 'grand ?parents?', 'mummy', 'papa', 'old (?:age|parents)', 'senior citizen']
+  couple: ['my wife', 'my husband', 'spouse', 'we both work', 'working couple', 'my partner']
+  single_or_shared: ['bachelor', 'i live alone', 'living alone', 'roommates?', 'flatmates?', '\bpg\b', 'hostel']
+  renter: ['landlord', 'tenant', 'on rent', 'rented (?:flat|house|apartment)', 'kiraya', 'owner of the flat']
+  homeowner: ['bought (?:a |my |our )?(?:flat|house|apartment|home)', 'own (?:flat|house|home)', 'new home owner', 'possession']
+  gated_society: ['society', 'gated', 'apartment complex', 'rwa', 'mygate', 'community']
+
+acquisition:
+  referral: ['friend (?:suggested|recommended|told)', 'recommended by', 'referr\w*', 'colleague (?:told|suggested)', 'word of mouth', 'someone suggested']
+  ads_social: ['instagram', 'facebook', 'insta ad', 'youtube ad', '\bad\b', 'advertisement', 'influencer']
+  search: ['googled', 'google search', 'searched (?:online|on google)', 'found (?:it )?online']
+  app_store: ['play ?store', 'app ?store']
+  moved_city: ['new to (?:the )?city', 'just (?:moved|shifted)', 'relocated', 'shifted to']
+  offline: ['hoarding', 'flyer', 'pamphlet', 'poster']
+
+alternatives:
+  local_provider: ['local (?:guy|wala|walla|plumber|electrician|person|vendor|shop|technician|parlou?r|salon|maid|service|people)s?', 'nearby (?:shop|guy|parlou?r)', 'market (?:se|wala)', 'bhaiya', 'our usual (?:guy|plumber|electrician)', 'regular (?:guy|plumber|electrician|parlou?r)']
+  same_pro_direct: ['personal (?:number|no|contact)', 'his number', 'her number', '(?:call|contact|book)\w* (?:him|her|them) directly', 'outside (?:the )?app', 'without (?:the )?app', 'directly (?:contact|call|book)\w*', 'gave (?:me )?(?:his|her) number', 'off.?platform']
+  neighbour_family: ['neighbou?rs?', 'padosi', 'relatives?', 'family friend', 'my (?:mom|mother)''?s (?:contact|guy)', 'cousin suggested']
+  whatsapp_society: ['whatsapp group', 'society group', 'apartment group', 'rwa', 'mygate', 'nobrokerhood', 'facility manager', 'maintenance (?:staff|team|guy)', 'society (?:plumber|electrician|maintenance)', 'watchman', 'security guard', 'building (?:plumber|electrician)']
+  other_app: ['justdial', 'just dial', 'nobroker', 'housejoy', 'snabbit', 'pronto', 'sulekha', 'yes ?madam', 'broomees', 'quikr', 'amazon (?:home )?services?', 'zepto', 'blinkit']
+  diy: ['diy', 'did it myself', '(?:do|did|fix|fixed) it (?:my)?self', 'youtube tutorial', 'khud (?:se|hi)', 'by myself']
+  in_house_help: ['(?:our|my) maid', '(?:our|my) cook', 'kaamwali', '(?:our|my) (?:house|domestic) help', 'full.?time help', '(?:our|my) bai', 'didi (?:does|comes)']
+  brand_service: ['service cent(?:er|re)', 'brand (?:technician|service)', 'company (?:technician|service)', 'lg service', 'samsung service', 'voltas service', 'daikin service', 'kent service', 'aquaguard']
+
+repeat_signals:
+  returned: ['booked again', 'rebooked', 're-booked', 'regular (?:customer|user)', 'always (?:book|use|call|order)\w*', 'every (?:month|time i|few months)', '(?:been )?using (?:it )?(?:for|since) (?:years|\d+ ?years|months|\d{4})', '(?:second|third|fourth|fifth|2nd|3rd|4th|5th|nth) time', 'loyal (?:customer|user)', 'using (?:uc|urban ?company) for', 'monthly (?:booking|service)', 'dobara book', 'hamesha', 'go.?to (?:app|for)']
+  not_returned: ['never (?:again|book\w*|use\w*|order\w*|recommend\w*)', 'won''?t (?:book|use|order|recommend)\w*', 'will not (?:book|use|order|recommend)\w*', 'uninstall\w*', 'delet\w* (?:the|this) app', 'last time (?:i|we) (?:book|use)\w*', 'stop(?:ped)? using', 'switch\w* to', 'moved to (?:a )?(?:local|another|other)', 'lost a (?:loyal )?customer', 'kabhi nahi', 'dobara nahi', 'not (?:going to|gonna) (?:book|use)']
+  intends_return: ['will (?:definitely )?(?:book|use|order) (?:again|more|it again)', '(?:would|will) recommend', 'will be (?:booking|using) again', 'next time (?:also|too) (?:i|we)']
+
+triggers:
+  planned_routine: ['every (?:month|\d+ months|year|quarter)', 'routine', 'regular (?:cleaning|service|maintenance)', 'scheduled', 'annual', 'yearly', 'maintenance', 'periodic', 'once a (?:month|year)']
+  reactive_breakdown: ['leak\w*', 'broke\w*', 'broken', 'not working', 'stopped working', 'tripp\w*', 'short circuit', 'chok\w*', 'block\w*', 'emergency', 'urgent\w*', 'kharab', 'damage\w*', 'not cooling', 'sparking']
+  life_event: ['diwali', 'festival', 'guests?', 'party', 'wedding', 'shaadi', 'puja', 'pooja', 'shifting', 'moving (?:in|out|house)', 'move.?(?:in|out)', 'new (?:flat|house|home)', 'baby (?:coming|arriving)', 'housewarming']
+  seasonal: ['summer', 'before (?:summer|monsoon|winter)', 'monsoon', 'rains?', 'winter', 'heat\w*', 'garmi', 'season']
+
+expectations:
+  reminder_next_due: ['remind\w*', 'next (?:service|cleaning|due)', 'when (?:is it|it''s) due', 'follow.?up', 'schedule (?:the )?next']
+  warranty_redo: ['warranty', 'guarantee', 'redo', 're.?do', 'revisit', 're-?service', '30 days?', 'within (?:a|\d+) (?:week|days)']
+  same_professional: ['same (?:professional|person|guy|lady|beautician|technician|partner|didi)', 'request(?:ed)? (?:him|her|the same)', 'favou?rite (?:professional|beautician)', 'rebook (?:him|her)']
+  proof_report: ['before (?:and|&) after', 'photos?', 'report', 'checklist', 'what (?:was|got) (?:done|replaced)']
+  support_resolution: ['support', 'customer care', 'helpline', 'chat (?:bot|support)', 'call ?back', 'refund\w*', 'complaint\w*']
+
+themes:
+  T01_need_not_recurring:     {label: "No new need within 90 days", controllable: "partial", node: N1, desc: "Job was one-off or long-cycle (annual deep clean, painting); nothing else came up"}
+  T02_next_need_unnoticed:    {label: "Didn't notice the next service was due", controllable: "yes", node: N1, desc: "Maintenance due (AC pre-summer, pest re-treatment, RO filter, salon cycle) but customer didn't realise or plan it"}
+  T03_category_unaware:       {label: "Didn't know UC does that", controllable: "yes", node: N2, desc: "Associates UC with one category only; used someone else for a different need"}
+  T04_out_of_mind:            {label: "UC not top of mind at the moment of need", controllable: "yes", node: N2, desc: "Forgot about UC / defaulted to habit when need arose"}
+  T05_same_pro_offplatform:   {label: "Went to the same professional directly", controllable: "partial", node: N3, desc: "Took the professional's number and booked outside the app"}
+  T06_local_default:          {label: "Local provider / society is the default", controllable: "partial", node: N3, desc: "Society plumber, local parlour, watchman's contact, neighbour referral handle it"}
+  T07_small_job_mismatch:     {label: "Job felt too small for the app", controllable: "partial", node: N3, desc: "Minor fix, visit charge or minimum order makes app feel like overkill"}
+  T08_price_value:            {label: "Price / value perception", controllable: "no", node: N3, desc: "Too expensive vs local; pricing complaints (out of solution scope)"}
+  T09_inconsistent_quality:   {label: "Different pro each time, inconsistent quality", controllable: "partial", node: N3, desc: "Unpredictable who comes; first great, next bad"}
+  T10_same_pro_unavailable:   {label: "Preferred professional not available", controllable: "partial", node: N4, desc: "Wanted the same person, couldn't get them"}
+  T11_slot_or_urgency:        {label: "No slot when needed / urgent need", controllable: "partial", node: N4, desc: "Availability, lead time, urgent breakdowns"}
+  T12_cancel_noshow:          {label: "Cancellations / no-show / delays", controllable: "no", node: N4, desc: "Pro cancelled, late, did not arrive"}
+  T13_bill_shock_upsell:      {label: "Bill shock / upsell / parts cost", controllable: "partial", node: N3, desc: "Final bill higher than expected, add-ons pushed, unclear spare-part pricing"}
+  T14_after_service_support:  {label: "After-service issue & support friction", controllable: "partial", node: N5, desc: "Warranty, redo, refund, chat-only support, unresolved complaints"}
+  T15_app_booking_friction:   {label: "App / booking friction", controllable: "yes", node: N4, desc: "Hard to find service, reschedule, payment or UX issues"}
+  T16_not_decision_maker:     {label: "Someone else decides / handles it", controllable: "partial", node: N2, desc: "Spouse, parent, landlord, society or maid manages the home"}
+  T17_planned_habit:          {label: "Planned, habitual use (returner driver)", controllable: "yes", node: N1, desc: "Routine schedule, trusts the platform, books on a cadence"}
+  T18_trust_delight:          {label: "Trust & delight from a good job (returner driver)", controllable: "yes", node: N3, desc: "Hygiene, professionalism, verified pros make them come back"}
+  T19_diy_or_postpone:        {label: "DIY / postpone / avoid", controllable: "yes", node: N1, desc: "Lives with it, does it themselves, delays the job"}
+  T20_in_house_help:          {label: "In-house help covers it", controllable: "partial", node: N1, desc: "Maid or cook covers cleaning; no need for an app"}
+  T21_safety_privacy:         {label: "Safety / privacy concerns", controllable: "partial", node: N3, desc: "Strangers at home, women's safety, theft fears"}
+  T22_life_event_one_off:     {label: "One-off life event", controllable: "partial", node: N1, desc: "Move-in/out clean, festival, wedding; not a recurring need"}
+  T23_product_not_service:    {label: "Product issue (Native RO / lock)", controllable: "no", node: N5, desc: "Problem is with a UC product, not a service visit"}
+  T99_other:                  {label: "Other", controllable: "no", node: N0, desc: "Anything else"}
+
+metric_nodes:
+  N1: {label: "A new need arises within 90 days", question: "Did the household need any home service again inside 90 days?"}
+  N2: {label: "UC is recalled and known for that need", question: "At the moment of need, did they think of UC and know it covers this?"}
+  N3: {label: "UC is chosen over alternatives", question: "Did UC beat the local guy, the same pro direct, DIY, in-house help?"}
+  N4: {label: "Booking goes through", question: "Could they get the slot / pro they wanted?"}
+  N5: {label: "Booking completes validly", question: "Completed without redo, warranty claim or refund?"}
+  N0: {label: "Not mapped", question: ""}
+
+questions:
+  Q1: "What do customers expect once a booking is complete?"
+  Q2: "How do they decide that a home service is needed, and when?"
+  Q3: "Who or what do they turn to when they need the same kind of service again, or a different one?"
+  Q4: "How do customers describe why they did or did not book again, in their own words?"
+  Q5: "What do they do outside the app: local providers, neighbours, family, WhatsApp groups?"
+  Q6: "What separates customers who return from customers who do not, in their own accounts?"
+  Q7: "How do these patterns differ by service category, city, household type and acquisition source?"
+  Q8: "What unmet needs emerge consistently across conversations?"

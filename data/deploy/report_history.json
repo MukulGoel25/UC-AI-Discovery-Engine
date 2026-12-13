@@ -1,0 +1,116 @@
+[
+  {
+    "tag": "v1",
+    "when": "2026-12-12T18:12",
+    "model": "gemini-3.1-flash-lite",
+    "n": 50,
+    "fields": {
+      "relevant": {
+        "n": 50,
+        "agreement": 0.86,
+        "kappa": 0.649
+      },
+      "repeat_status": {
+        "n": 50,
+        "agreement": 0.38,
+        "kappa": 0.142
+      },
+      "primary_theme": {
+        "n": 50,
+        "agreement": 0.74,
+        "kappa": 0.689
+      },
+      "next_need_handler": {
+        "n": 50,
+        "agreement": 0.66,
+        "kappa": 0.0
+      },
+      "need_trigger": {
+        "n": 50,
+        "agreement": 0.72,
+        "kappa": 0.406
+      },
+      "nothing_went_wrong": {
+        "n": 50,
+        "agreement": 0.78,
+        "kappa": 0.614
+      }
+    }
+  },
+  {
+    "tag": "v2",
+    "when": "2026-12-12T18:15",
+    "model": "gemini-3.1-flash-lite",
+    "n": 50,
+    "fields": {
+      "relevant": {
+        "n": 50,
+        "agreement": 0.82,
+        "kappa": 0.565
+      },
+      "repeat_status": {
+        "n": 50,
+        "agreement": 0.76,
+        "kappa": 0.476
+      },
+      "primary_theme": {
+        "n": 50,
+        "agreement": 0.62,
+        "kappa": 0.557
+      },
+      "next_need_handler": {
+        "n": 50,
+        "agreement": 0.88,
+        "kappa": 0.0
+      },
+      "need_trigger": {
+        "n": 50,
+        "agreement": 0.78,
+        "kappa": 0.457
+      },
+      "nothing_went_wrong": {
+        "n": 50,
+        "agreement": 0.76,
+        "kappa": 0.581
+      }
+    }
+  },
+  {
+    "tag": "v2b",
+    "when": "2026-12-12T18:18",
+    "model": "gemini-3.1-flash-lite",
+    "n": 50,
+    "fields": {
+      "relevant": {
+        "n": 50,
+        "agreement": 0.82,
+        "kappa": 0.565
+      },
+      "repeat_status": {
+        "n": 50,
+        "agreement": 0.74,
+        "kappa": 0.451
+      },
+      "primary_theme": {
+        "n": 50,
+        "agreement": 0.6,
+        "kappa": 0.535
+      },
+      "next_need_handler": {
+        "n": 50,
+        "agreement": 0.9,
+        "kappa": 0.0
+      },
+      "need_trigger": {
+        "n": 50,
+        "agreement": 0.8,
+        "kappa": 0.485
+      },
+      "nothing_went_wrong": {
+        "n": 50,
+        "agreement": 0.76,
+        "kappa": 0.581
+      }
+    }
+  }
+]

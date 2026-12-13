@@ -1,0 +1,181 @@
+date_from: "2023-01-01"
+country: in
+
+playstore:
+  enabled: true
+  langs: [en, hi]
+  sorts: [newest]
+  apps:
+    - {name: Urban Company, id: com.urbanclap.urbanclap, target: uc, max: 150000}
+    - {name: Snabbit, query: "Snabbit home services", target: substitute, max: 15000}
+    - {name: Pronto, id: com.company.pronto, target: substitute, max: 10000}
+    - {name: NoBroker, id: com.nobroker.app, target: substitute, max: 10000}
+    - {name: Housejoy, query: "Housejoy home services", target: substitute, max: 5000}
+    - {name: Yes Madam, id: yesmadamservices.app.com.yesmadamservices, target: substitute, max: 12000}
+    - {name: Justdial, id: com.justdial.search, target: substitute, max: 6000}
+    - {name: Sulekha, query: "Sulekha local services", target: substitute, max: 2000}
+
+appstore:
+  enabled: true
+  sorts: [mostrecent, mosthelpful]
+  apps:
+    - {name: Urban Company, id: 1032480595, target: uc}
+    - {name: Snabbit, query: "Snabbit", target: substitute}
+    - {name: Pronto, query: "Pronto house help", target: substitute}
+    - {name: Yes Madam, query: "Yes Madam", target: substitute}
+    - {name: NoBroker, query: "NoBroker", target: substitute}
+
+youtube:
+  enabled: true
+  quota_budget: 3400
+  videos_per_query: 50
+  max_comments_per_video: 1500
+  include_replies: true
+  order: relevance
+  queries:
+    - urban company review
+    - urban company review 2026
+    - urban company review 2025
+    - urban company experience honest
+    - urban company deep cleaning review
+    - urban company ac service review
+    - urban company salon at home review
+    - urban company waxing review
+    - urban company facial at home review
+    - urban company spa massage at home
+    - urban company men haircut at home
+    - urban company bathroom cleaning
+    - urban company kitchen cleaning
+    - urban company sofa cleaning
+    - urban company pest control
+    - urban company plumber electrician
+    - urban company carpenter
+    - urban company painting review
+    - urban company ro service
+    - urban company water purifier native
+    - urban company washing machine repair
+    - insta help urban company
+    - urban company maid
+    - urban company vs local
+    - urban company scam
+    - urban company refund complaint
+    - urban company customer care experience
+    - urban company hindi review
+    - urban company kaisa hai
+    - urbanclap review
+    - urban company full home cleaning vlog
+    - urban company cleaning vlog
+    - snabbit review
+    - snabbit vs urban company
+    - pronto maid app review
+    - pronto vs snabbit
+    - yes madam review
+    - house help app bangalore
+    - maid app review india
+    - home services app india
+    - salon at home india review
+    - home salon service review india
+    - ac service at home india
+    - ac service at home cost india
+    - home deep cleaning india
+    - bathroom cleaning service india
+    - kitchen deep cleaning india
+    - sofa cleaning at home india
+    - termite treatment home india
+    - termite control home india
+    - move in cleaning india
+    - diwali cleaning service home
+    - how to find plumber electrician india
+    - finding maid in bangalore
+
+reddit:
+  enabled: false
+  mode: listing
+  date_from: "2025-06-01"
+  window_days: 30
+  max_posts_per_sub: 60000
+  base_url: https://arctic-shift.photon-reddit.com
+  max_per_query: 1500
+  comments_per_post: 150
+  search_comments: false
+  subreddits:
+    india: null
+    AskIndia: null
+    indiasocial: null
+    TwoXIndia: null
+    IndianHomeowners: null
+    indianrealestate: null
+    bangalore: Bengaluru
+    mumbai: Mumbai
+    delhi: Delhi
+    gurgaon: Gurugram
+    noida: Noida
+    pune: Pune
+    hyderabad: Hyderabad
+    chennai: Chennai
+    kolkata: Kolkata
+    ahmedabad: Ahmedabad
+    jaipur: Jaipur
+    Chandigarh: Chandigarh
+    kochi: Kochi
+    lucknow: Lucknow
+  queries:
+    - urban company
+    - urbanclap
+    - urban clap
+    - insta help
+    - snabbit
+    - pronto maid
+    - deep cleaning
+    - ac service
+    - pest control
+    - plumber
+    - electrician
+    - house help
+    - maid
+    - salon at home
+    - carpenter
+    - home services
+
+web:
+  enabled: true
+  user_agent: "UC-Discovery-Research/1.0 (student research project; contact via GitHub)"
+  delay_seconds: 2
+  sites:
+    - name: consumercomplaints_in
+      family: complaint
+      start_urls:
+        - https://www.consumercomplaints.in/urban-company-b115885
+        - https://www.consumercomplaints.in/bycompany/urbanclap-a400370.html
+      item_pattern: 'consumercomplaints\.in/[a-z0-9-]*urban[a-z0-9-]*-c\d+$'
+      follow_pattern: '(urban-company-b115885|urbanclap-a400370)[^#]*(page|p=)\D?\d+'
+      max_pages: 80
+      max_items: 1600
+    - name: voxya
+      family: complaint
+      enabled: false
+      start_urls:
+        - https://voxya.com/consumer-complaints/urban-company
+      item_pattern: 'voxya\.com/consumer-complaints/[^/]+/\d+$'
+      follow_pattern: 'voxya\.com/consumer-complaints/urban-company[^#]*page'
+      max_pages: 10
+      max_items: 200
+    - name: trustpilot
+      family: complaint
+      enabled: false
+      start_urls: []
+      item_pattern: ''
+      follow_pattern: ''
+
+investor:
+  enabled: true
+  urls:
+    - https://nsearchives.nseindia.com/corporate/URBANCO_17102026193006_Urban_Company_Transcript_16102026.pdf
+    - https://nsearchives.nseindia.com/corporate/URBANCO_16102026160706_Urban_Company_Shareholders_Letter_Q2_FY27.pdf
+    - https://nsearchives.nseindia.com/corporate/URBANCO_23012026153501_UC_Shareholders_Letter_23012026.pdf
+  keywords: [repeat, retention, retain, cohort, frequency, habit, loyal, existing customer, new user,
+             transacting, NPS, rating, trust, quality, cross-sell, category, InstaHelp, Native,
+             membership, plus, satisfaction, complaint, reliability, professional]
+
+manual:
+  enabled: true

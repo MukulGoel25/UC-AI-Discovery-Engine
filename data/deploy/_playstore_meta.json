@@ -1,0 +1,114 @@
+{
+  "Urban Company": {
+    "id": "com.urbanclap.urbanclap",
+    "histogram": [
+      61862,
+      8685,
+      24081,
+      200972,
+      1850146
+    ],
+    "score": 4.756427,
+    "ratings": 2145752,
+    "reviews": 221234,
+    "target": "uc"
+  },
+  "Snabbit": {
+    "id": "com.snabbit.customer",
+    "histogram": [
+      3729,
+      657,
+      1874,
+      10582,
+      162977
+    ],
+    "score": 4.8263454,
+    "ratings": 179824,
+    "reviews": 16512,
+    "target": "substitute"
+  },
+  "NoBroker": {
+    "id": "com.nobroker.app",
+    "histogram": [
+      33549,
+      2876,
+      2792,
+      6831,
+      458464
+    ],
+    "score": 4.6922774,
+    "ratings": 504518,
+    "reviews": 190864,
+    "target": "substitute"
+  },
+  "Housejoy": {
+    "id": "com.grownext.homeneedprouserapp",
+    "histogram": [
+      794,
+      9,
+      9,
+      88,
+      1973
+    ],
+    "score": 3.8464165,
+    "ratings": 2877,
+    "reviews": 2372,
+    "target": "substitute"
+  },
+  "Justdial": {
+    "id": "com.justdial.search",
+    "histogram": [
+      80729,
+      15880,
+      33735,
+      80469,
+      825917
+    ],
+    "score": 4.4998684,
+    "ratings": 1036735,
+    "reviews": 144656,
+    "target": "substitute"
+  },
+  "Sulekha": {
+    "id": "sulekha.yellowpages.lcf",
+    "histogram": [
+      7951,
+      549,
+      628,
+      1068,
+      7166
+    ],
+    "score": 2.9393666,
+    "ratings": 17366,
+    "reviews": 6035,
+    "target": "substitute"
+  },
+  "Pronto": {
+    "id": "com.company.pronto",
+    "histogram": [
+      17170,
+      1080,
+      1400,
+      16254,
+      78363
+    ],
+    "score": 4.203799,
+    "ratings": 114271,
+    "reviews": 78666,
+    "target": "substitute"
+  },
+  "Yes Madam": {
+    "id": "yesmadamservices.app.com.yesmadamservices",
+    "histogram": [
+      4946,
+      784,
+      2692,
+      19789,
+      137764
+    ],
+    "score": 4.71491,
+    "ratings": 165980,
+    "reviews": 31022,
+    "target": "substitute"
+  }
+}

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/clean/
+data/emb/
+data/coded/
+data/out/
+data/manual/investor/*.pdf
+data/DEMO
+.streamlit/secrets.toml
